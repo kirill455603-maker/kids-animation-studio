@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+const load = () => import('../../src/engine/spatial.ts');
+const identity = () => ({x:0,y:0,scaleX:1,scaleY:1,rotationDeg:0,pivotX:0,pivotY:0});
+function near(a,b) { assert.ok(Math.abs(a.x-b.x)<1e-9); assert.ok(Math.abs(a.y-b.y)<1e-9); }
+test('spatial: identity preserves local point',async()=>{const {localToWorld}=await load();near(localToWorld({x:4,y:7},identity()),{x:4,y:7});});
+test('spatial: scales and translates relative to pivot',async()=>{const {localToWorld}=await load();near(localToWorld({x:12,y:23},{...identity(),x:100,y:200,pivotX:10,pivotY:20,scaleX:2,scaleY:3}),{x:104,y:209});});
+test('spatial: positive rotation is clockwise on y-down canvas',async()=>{const {localToWorld}=await load();near(localToWorld({x:3,y:0},{...identity(),rotationDeg:90}),{x:0,y:3});});
+test('spatial: inverse restores original local point',async()=>{const {localToWorld,worldToLocal}=await load();const t={x:-40,y:20,scaleX:2,scaleY:0.5,rotationDeg:37,pivotX:3,pivotY:9};near(worldToLocal(localToWorld({x:13,y:-7},t),t),{x:13,y:-7});});
+test('spatial: rejects invalid or noninvertible transformations',async()=>{const {localToWorld,worldToLocal}=await load();for(const t of [{...identity(),scaleX:0},{...identity(),scaleY:-1},{...identity(),x:Infinity},{...identity(),rotationDeg:NaN}]){assert.throws(()=>localToWorld({x:1,y:2},t),RangeError);assert.throws(()=>worldToLocal({x:1,y:2},t),RangeError);}assert.throws(()=>localToWorld({x:NaN,y:0},identity()),RangeError);});
+test('spatial: rejects nonfinite transformed output',async()=>{const {localToWorld}=await load();assert.throws(()=>localToWorld({x:Number.MAX_VALUE,y:0},{...identity(),scaleX:2}),RangeError);});
+test('layers: sorts background to overlay regardless of depth',async()=>{const {sortLayers}=await load();const input=[{id:'ui',band:'overlay',z:-9},{id:'bear',band:'character',z:1},{id:'sky',band:'background',z:900},{id:'tree',band:'environment',z:3},{id:'flower',band:'foreground',z:-5},{id:'arrow',band:'effect',z:0}];assert.deepEqual(sortLayers(input).map(x=>x.id),['sky','tree','bear','flower','arrow','ui']);});
+test('layers: sorts depth and breaks ties deterministically by id without mutation',async()=>{const {sortLayers}=await load();const input=Object.freeze([{id:'b',band:'character',z:0},{id:'a',band:'character',z:0},{id:'c',band:'character',z:-1}]);assert.deepEqual(sortLayers(input).map(x=>x.id),['c','a','b']);assert.deepEqual(input.map(x=>x.id),['b','a','c']);assert.deepEqual(sortLayers([...input].reverse()).map(x=>x.id),['c','a','b']);});
+test('layers: rejects invalid group, depth, identifier and duplicate ids',async()=>{const {sortLayers}=await load();for(const input of [[{id:'a',band:'bogus',z:0}],[{id:'a',band:'character',z:Infinity}],[{id:'a',band:'character',z:1.5}],[{id:'../a',band:'character',z:0}],[{id:'a',band:'character',z:0},{id:'a',band:'foreground',z:1}]])assert.throws(()=>sortLayers(input),RangeError);});
+test('layers: accepts an empty scene',async()=>{const {sortLayers}=await load();assert.deepEqual(sortLayers([]),[]);});
