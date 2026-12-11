@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "2.2",
+  "currentStage": "2.3",
   "activeTask": null,
-  "lastCompletedTask": "2.1-scene-manifest-v1",
-  "nextTask": "2.2-coordinate-layer-model",
+  "lastCompletedTask": "2.2-coordinate-layer-model",
+  "nextTask": "2.3-timeline-event-model",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "scene-schema-verified",
+  "checkpoint": "spatial-model-verified",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
     "1.4-account-billing-and-main-ci",
     "render-approval-and-runtime-validation"
   ],
-  "lastVerifiedCommit": "a52f4fe74e8b631a455697ee560d12912df73a9b",
+  "lastVerifiedCommit": "6101bd3cebc9382d22a4272ef7dd3065239bef9e",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
