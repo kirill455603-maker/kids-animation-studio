@@ -1,17 +1,21 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "1.1",
+  "currentStage": "2.2",
   "activeTask": null,
-  "lastCompletedTask": "1.1b-offline-metadata-validator",
-  "nextTask": "1.1b-real-registry-metadata-license-security",
+  "lastCompletedTask": "2.1-scene-manifest-v1",
+  "nextTask": "2.2-coordinate-layer-model",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "metadata-validator-draft",
+  "checkpoint": "scene-schema-verified",
   "retryCount": 0,
-  "blockedTasks": [],
-  "lastVerifiedCommit": "72c067614321bcc5b6bb49f6a81501f14108dd45",
-  "resourceStatus": "unconfirmed",
+  "blockedTasks": [
+    "1.1b-license-eligibility-and-transitive-obligations",
+    "1.4-account-billing-and-main-ci",
+    "render-approval-and-runtime-validation"
+  ],
+  "lastVerifiedCommit": "a52f4fe74e8b631a455697ee560d12912df73a9b",
+  "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
 }
