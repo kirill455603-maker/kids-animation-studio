@@ -7,6 +7,9 @@ on:
       - '.github/workflows/foundation-preflight.yml'
       - 'docs/toolchain-candidates.json'
       - 'scripts/check-package-metadata.mjs'
+      - 'tests/foundation/**'
+      - 'package.json'
+      - 'package-lock.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -44,6 +47,8 @@ jobs:
           JS
       - name: Structural validation
         run: node scripts/check-package-metadata.mjs docs/toolchain-candidates.json "$RUNNER_TEMP/foundation-metadata.json"
+      - name: Run foundation regression tests
+        run: npm test
       - name: Resolve trial lockfile and audit dependencies
         run: |
           set -euo pipefail
@@ -51,7 +56,11 @@ jobs:
           node --input-type=module <<'JS'
           import {readFileSync,writeFileSync} from 'node:fs';
           const candidates = JSON.parse(readFileSync('docs/toolchain-candidates.json','utf8'));
-          writeFileSync(process.env.RUNNER_TEMP+'/foundation-audit/package.json', JSON.stringify({name:'foundation-audit',version:'0.0.0',private:true,dependencies:candidates},null,2));
+          const manifest = JSON.parse(readFileSync('package.json','utf8'));
+          const declared = {...manifest.dependencies,...manifest.devDependencies};
+          if (JSON.stringify(Object.entries(declared).sort()) !== JSON.stringify(Object.entries(candidates).sort())) throw new Error('Manifest differs from reviewed candidates');
+          if (manifest.private !== true) throw new Error('Studio manifest must be private');
+          writeFileSync(process.env.RUNNER_TEMP+'/foundation-audit/package.json', readFileSync('package.json'));
           JS
           cd "$RUNNER_TEMP/foundation-audit"
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org --fetch-retries=0 --fetch-timeout=20000
@@ -73,4 +82,17 @@ jobs:
           set -e
           cat audit.json
           node -e 'const r=require("./audit.json"); if(r.error || !r.metadata?.vulnerabilities) process.exit(1)'
-          exit "$result"
+          if [ "$result" -ne 0 ]; then exit "$result"; fi
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const raw = readFileSync('package-lock.json','utf8');
+          const lock = JSON.parse(raw);
+          for (const pkg of Object.values(lock.packages)) {
+            if (pkg.resolved && !pkg.resolved.startsWith('https://registry.npmjs.org/')) throw new Error('Unexpected lockfile registry');
+          }
+          console.log('FOUNDATION_LOCK_SHA256 '+createHash('sha256').update(raw).digest('hex'));
+          const chunks = raw.match(/[\s\S]{1,2048}/g);
+          for (let i=0;i<chunks.length;i++) console.log('FOUNDATION_LOCK_CHUNK '+i+' '+JSON.stringify(chunks[i]));
+          console.log('FOUNDATION_LOCK_END '+chunks.length);
+          JS
