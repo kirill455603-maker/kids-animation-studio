@@ -9,3 +9,9 @@ Hybrid art pack: the existing 29-group SVG reference remains available while ind
 - A full illustration cannot be split automatically into usable rig layers merely by cropping visible regions. Hidden areas must be reconstructed and the neutral pose and movement inspected. Existing 29 anchors remain a provisional technical rig; if the art differs significantly, document a new mapping rather than silently distort the art.
 - First pilot replaces only head artwork, then checks neck, ears and facial overlays. Independent hands and clothing follow only after this succeeds.
 - Model sheet and art reference remain draft; a reference image is not a cutout resource. No production publishing until visual, rights and resource gates are passed.
+
+## Проверенный результат b1
+CI №32 (48882504525): 96/96, TypeScript и аудит успешно. Проверки основаны на синтетических описаниях слоёв и заголовках PNG, не на настоящих художественных файлах. Техническая регистрация готова; загрузчик/декодер, визуальная композиция и восстановление скрытых зон остаются открытыми.
+
+## Бриф художественного кандидата b2
+Оригинальный дружелюбный антропоморфный медвежонок-объясняющий для детей 3–6 лет, полный рост, фронт 0°, нейтральная поза, руки свободно в стороны от тела, читаемые кисти, устойчивые пропорции, коричневый мягкий мех, мятно-зелёная футболка, синие брюки, тёмная обувь. Свет сверху слева, премиальная мягкая 2.5D светотень, натуральная мелкая фактура без визуального шума. Прозрачный фон, без текста и реквизита. Это предложение внешности на основе v4, не утверждённый канон; художественные пропорции могут отличаться, поэтому потребуется проверка и отдельная карта привязок. Цельная концепция не является набором cutout-слоёв.
