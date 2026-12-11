@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "studioMode": "development",
+  "currentStage": "1.1",
+  "activeTask": null,
+  "lastCompletedTask": "R10-Q8",
+  "nextTask": "1.1-toolchain-verification",
+  "status": "idle",
+  "priority": "P1",
+  "checkpoint": "foundation-layout",
+  "retryCount": 0,
+  "blockedTasks": [],
+  "lastVerifiedCommit": "a7fe6fc5011b0029bfa2f72c30d74479e12cc149",
+  "resourceStatus": "unknown",
+  "additionalBudget": 0,
+  "updatedAt": "2026-12-11"
+}
