@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2a-visible-raster-extraction-and-reconstruction",
-  "nextTask": "3.1d-b2b-hidden-area-reconstruction-and-binary-import",
+  "lastCompletedTask": "3.1d-b2b1-alpha-cleanup-and-wrist-overlap-study",
+  "nextTask": "3.1d-b2b2-anatomical-joints-and-rig-layer-refinement",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "visible-cutout-ci-green-real-neutral-reconstruction-verified",
+  "checkpoint": "alpha-cleanup-verified-wrist-pose-study-seams-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,8 +17,8 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "26f39de535e53fdbf3849b21189ccd74991b7db9",
+  "lastVerifiedCommit": "26eba3f321785126cee295be9591f21b913fd420",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-12"
 }
