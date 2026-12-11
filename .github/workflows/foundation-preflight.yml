@@ -1,5 +1,12 @@
 name: Foundation dependency preflight
 on:
+  push:
+    branches:
+      - feature/foundation-ci-preflight
+    paths:
+      - '.github/workflows/foundation-preflight.yml'
+      - 'docs/toolchain-candidates.json'
+      - 'scripts/check-package-metadata.mjs'
   workflow_dispatch:
 permissions:
   contents: read
