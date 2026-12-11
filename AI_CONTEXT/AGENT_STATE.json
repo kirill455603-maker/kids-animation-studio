@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b1-alpha-cleanup-and-wrist-overlap-study",
-  "nextTask": "3.1d-b2b2-anatomical-joints-and-rig-layer-refinement",
+  "lastCompletedTask": "3.1d-b2b2a-visible-layer-hierarchy-and-alpha-compositor",
+  "nextTask": "3.1d-b2b2b-overlapping-anatomical-art-and-face-base",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "alpha-cleanup-verified-wrist-pose-study-seams-open",
+  "checkpoint": "18-layer-neutral-exact-pose-gaps-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "26eba3f321785126cee295be9591f21b913fd420",
+  "lastVerifiedCommit": "c24575c029c81631fc69eca468e0f2c6c1450490",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
