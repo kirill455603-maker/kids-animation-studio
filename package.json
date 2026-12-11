@@ -1,0 +1,23 @@
+{
+  "name": "kids-animation-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.23.0",
+    "npm": "11.21.3"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "test": "node --test tests/foundation/*.test.mjs"
+  },
+  "dependencies": {
+    "remotion": "4.0.549",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.549",
+    "typescript": "5.9.3"
+  }
+}
