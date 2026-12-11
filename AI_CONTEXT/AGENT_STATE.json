@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b2a-visible-layer-hierarchy-and-alpha-compositor",
-  "nextTask": "3.1d-b2b2b-overlapping-anatomical-art-and-face-base",
+  "lastCompletedTask": "3.1d-b2b2b-bounded-underpaint-study",
+  "nextTask": "3.1d-b2b2c-independent-anatomical-art-and-alpha-qa",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "18-layer-neutral-exact-pose-gaps-open",
+  "checkpoint": "underpaint-ci-green-visual-and-neutral-alpha-gates-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "c24575c029c81631fc69eca468e0f2c6c1450490",
+  "lastVerifiedCommit": "9f246d1319944ee2a5888cb3a02aa1e73fd4b0ca",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
