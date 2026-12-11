@@ -54,7 +54,8 @@ export interface LayerRef {
 
 /** Back-to-front paint order; input objects and array are not mutated. */
 export function sortLayers<T extends LayerRef>(layers: readonly T[]): T[] {
-  if (!Array.isArray(layers)) throw new RangeError('Expected an array of layers');
+  // Check the runtime shape without narrowing the generic readonly array to any[].
+  if (!Array.isArray(layers as unknown)) throw new RangeError('Expected an array of layers');
   const seen = new Set<string>();
   for (const layer of layers) {
     if (!layer || typeof layer.id !== 'string' || !/^[a-z0-9]/.test(layer.id)
