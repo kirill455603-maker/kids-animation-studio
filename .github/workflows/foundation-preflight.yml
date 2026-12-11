@@ -13,6 +13,7 @@ on:
       - 'scripts/raster-rig-pilot.mjs'
       - 'scripts/raster-pose-compose.mjs'
       - 'scripts/raster-art-recovery.mjs'
+      - 'scripts/raster-art-qa.mjs'
       - 'tests/foundation/**'
       - 'package.json'
       - 'package-lock.json'
