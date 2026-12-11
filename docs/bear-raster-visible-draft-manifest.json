@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "viewAngleDeg": 0,
+  "status": "visible-only-draft",
+  "approved": false,
+  "hiddenAreasRestored": false,
+  "faceRigged": false,
+  "sourceSha256": "8becc248a39fba35800361bc4d7254b76a97e0729ca6c69862d4aa4d83435057",
+  "canvas": {
+    "width": 1122,
+    "height": 1402
+  },
+  "layers": [
+    {
+      "id": "trousers",
+      "parentId": null,
+      "file": "trousers.png",
+      "rect": {
+        "x": 41,
+        "y": 885,
+        "width": 1037,
+        "height": 358
+      },
+      "pivot": {
+        "x": 561,
+        "y": 908
+      },
+      "localPivotPx": {
+        "x": 520,
+        "y": 23
+      }
+    },
+    {
+      "id": "shoe_l",
+      "parentId": "trousers",
+      "file": "shoe_l.png",
+      "rect": {
+        "x": 229,
+        "y": 1239,
+        "width": 276,
+        "height": 163
+      },
+      "pivot": {
+        "x": 392,
+        "y": 1239
+      },
+      "localPivotPx": {
+        "x": 163,
+        "y": 0
+      }
+    },
+    {
+      "id": "shoe_r",
+      "parentId": "trousers",
+      "file": "shoe_r.png",
+      "rect": {
+        "x": 611,
+        "y": 1243,
+        "width": 495,
+        "height": 159
+      },
+      "pivot": {
+        "x": 708,
+        "y": 1243
+      },
+      "localPivotPx": {
+        "x": 97,
+        "y": 0
+      }
+    },
+    {
+      "id": "torso",
+      "parentId": "trousers",
+      "file": "torso.png",
+      "rect": {
+        "x": 364,
+        "y": 484,
+        "width": 391,
+        "height": 424
+      },
+      "pivot": {
+        "x": 561,
+        "y": 878
+      },
+      "localPivotPx": {
+        "x": 197,
+        "y": 394
+      }
+    },
+    {
+      "id": "arm_l",
+      "parentId": "torso",
+      "file": "arm_l.png",
+      "rect": {
+        "x": 105,
+        "y": 478,
+        "width": 323,
+        "height": 359
+      },
+      "pivot": {
+        "x": 412,
+        "y": 571
+      },
+      "localPivotPx": {
+        "x": 307,
+        "y": 93
+      }
+    },
+    {
+      "id": "arm_r",
+      "parentId": "torso",
+      "file": "arm_r.png",
+      "rect": {
+        "x": 694,
+        "y": 470,
+        "width": 408,
+        "height": 367
+      },
+      "pivot": {
+        "x": 710,
+        "y": 571
+      },
+      "localPivotPx": {
+        "x": 16,
+        "y": 101
+      }
+    },
+    {
+      "id": "hand_l",
+      "parentId": "arm_l",
+      "file": "hand_l.png",
+      "rect": {
+        "x": 0,
+        "y": 837,
+        "width": 336,
+        "height": 160
+      },
+      "pivot": {
+        "x": 269,
+        "y": 837
+      },
+      "localPivotPx": {
+        "x": 269,
+        "y": 0
+      }
+    },
+    {
+      "id": "hand_r",
+      "parentId": "arm_r",
+      "file": "hand_r.png",
+      "rect": {
+        "x": 790,
+        "y": 837,
+        "width": 270,
+        "height": 162
+      },
+      "pivot": {
+        "x": 853,
+        "y": 837
+      },
+      "localPivotPx": {
+        "x": 63,
+        "y": 0
+      }
+    },
+    {
+      "id": "head_composite",
+      "parentId": "torso",
+      "file": "head_composite.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1102,
+        "height": 500
+      },
+      "pivot": {
+        "x": 561,
+        "y": 490
+      },
+      "localPivotPx": {
+        "x": 561,
+        "y": 490
+      }
+    }
+  ],
+  "artifactsLocation": "external-bundle-not-committed",
+  "reconstructionVerified": {
+    "visiblePixelDifferences": 0,
+    "alphaPixelDifferences": 0
+  },
+  "filesSha256": {
+    "arm_l.png": "dc8400d7a9cd66fecb0b99fd9957ed7f4d4f91dc46c8b0b46610a675b2d6db24",
+    "arm_r.png": "4bcfcde02778a3e8d866615a01845f295ae97438f4283eab32b61abe01e597e8",
+    "hand_l.png": "8a052bd1051ca632a3af3550379a2b938ca6dcfa599bb920f72b08e846843815",
+    "hand_r.png": "c3877d44852eacb52a046494fb0c69f24315ea5526cda31f712a16fbfaed81d7",
+    "head_composite.png": "e1e3f791f132204ac9ae949381b2389fff6238dbd45038e02d0234e37b673da3",
+    "original-concept.png": "8becc248a39fba35800361bc4d7254b76a97e0729ca6c69862d4aa4d83435057",
+    "reassembled.png": "aa2c3fbd026434374f082231cd7e7c570c02492f7fcb24ad8ee94a599785ac96",
+    "shoe_l.png": "92b56194d2ea8c6fa3352d1e4876b68b635732bf96a178990e72ec5a16ffbf65",
+    "shoe_r.png": "175d7c88ffc485029965811f46bf590334cffa3d944e88d8e1c694e03e879037",
+    "torso.png": "f74120267bec789f1dd626506cf074486882984a556418df1a2dd5e1019ac407",
+    "trousers.png": "e3c7ea1b8bd7b3f8fe246b305ea83a5ce8ebf56f5387a0c7f27326fb1befd594"
+  }
+}
