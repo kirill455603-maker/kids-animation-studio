@@ -10,6 +10,8 @@ on:
       - 'scripts/rgba-png.mjs'
       - 'scripts/raster-cutout-pilot.mjs'
       - 'scripts/raster-joint-prep.mjs'
+      - 'scripts/raster-rig-pilot.mjs'
+      - 'scripts/raster-pose-compose.mjs'
       - 'tests/foundation/**'
       - 'package.json'
       - 'package-lock.json'
