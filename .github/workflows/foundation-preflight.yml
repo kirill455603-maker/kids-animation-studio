@@ -14,6 +14,7 @@ on:
       - 'scripts/raster-pose-compose.mjs'
       - 'scripts/raster-art-recovery.mjs'
       - 'scripts/raster-art-qa.mjs'
+      - 'scripts/independent-atlas.mjs'
       - 'tests/foundation/**'
       - 'package.json'
       - 'package-lock.json'
