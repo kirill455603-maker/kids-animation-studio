@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "2.4",
+  "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "2.3-timeline-event-model",
-  "nextTask": "2.4-camera-composition",
+  "lastCompletedTask": "2.4-camera-composition-model",
+  "nextTask": "3.1-bear-character-prototype",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "timeline-model-verified",
+  "checkpoint": "deterministic-frame-model-verified",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
     "1.4-account-billing-and-main-ci",
-    "render-approval-and-runtime-validation"
+    "render-approval-and-runtime-validation",
+    "stage-2-visual-render-gate"
   ],
-  "lastVerifiedCommit": "e9fce0b9c54f44bb126ccb6fa78f3b1d12a8aff7",
+  "lastVerifiedCommit": "49c5dd34dd7f7fee537641b7da1ac92176774de9",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
