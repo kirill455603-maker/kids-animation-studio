@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1a-bear-front-draft",
-  "nextTask": "3.1b-bear-visual-refinement",
+  "lastCompletedTask": "3.1b-bear-front-v2-technical",
+  "nextTask": "3.1b-v3-seams-hands-silhouette",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-front-svg-verified",
+  "checkpoint": "bear-v2-ci-green-static-review-defects-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -16,7 +16,7 @@
     "stage-2-visual-render-gate",
     "character-canon-visual-acceptance"
   ],
-  "lastVerifiedCommit": "c87e5e39cbdd20150bd07c4304636c848ecdf456",
+  "lastVerifiedCommit": "e4992f9b644a797bfd527e1895ec692bf497a854",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
