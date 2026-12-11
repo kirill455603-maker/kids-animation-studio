@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "study": "underpaint-regression",
+  "verifiedCommit": "09b5093a5045fe0992089baf09d5828d28220012",
+  "ciRun": 48897568454,
+  "ciTests": 122,
+  "actualImageCheck": {
+    "environment": "chat-node-22.16.0",
+    "canvas": {
+      "width": 1122,
+      "height": 1402
+    },
+    "referenceSha256": "a186d6f9541dfcf7c3fc020f06d2e4cdc41aa963cc0dbe9ab7492bd5bd350b9b",
+    "candidateSha256": "8a07e2aed293c47c5469571bc8831ee9ea68927610da1ab9686ed745fac30f3c",
+    "qaGitBlob": "f87635135676037c262f2379d90008da00d9c47d",
+    "codecGitBlob": "672a3e8f17e71b7ff811c0cc2b833a9be73cf2d0",
+    "metrics": {
+      "exact": false,
+      "changedVisiblePixels": 108973,
+      "changedAlphaPixels": 108973,
+      "alphaIncreasedPixels": 108973,
+      "alphaDecreasedPixels": 0,
+      "silhouetteAddedPixels": 0,
+      "silhouetteLostPixels": 0,
+      "changedOpaquePixels": 0,
+      "maxAlphaDelta": 4
+    }
+  },
+  "productionApproved": false
+}
