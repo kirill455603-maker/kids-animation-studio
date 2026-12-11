@@ -7,6 +7,8 @@ on:
       - '.github/workflows/foundation-preflight.yml'
       - 'docs/toolchain-candidates.json'
       - 'scripts/check-package-metadata.mjs'
+      - 'scripts/rgba-png.mjs'
+      - 'scripts/raster-cutout-pilot.mjs'
       - 'tests/foundation/**'
       - 'package.json'
       - 'package-lock.json'
