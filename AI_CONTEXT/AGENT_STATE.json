@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b2b-bounded-underpaint-study",
-  "nextTask": "3.1d-b2b2c-independent-anatomical-art-and-alpha-qa",
+  "lastCompletedTask": "3.1d-b2b2c1-independent-art-contract-and-alpha-qa",
+  "nextTask": "3.1d-b2b2c2-independent-atlas-and-registration",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "underpaint-ci-green-visual-and-neutral-alpha-gates-open",
+  "checkpoint": "art-qa-green-real-regression-confirmed",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "9f246d1319944ee2a5888cb3a02aa1e73fd4b0ca",
+  "lastVerifiedCommit": "09b5093a5045fe0992089baf09d5828d28220012",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
