@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-a-modular-artpack-relief-comparison",
-  "nextTask": "3.1d-b-original-raster-art-cutout-pilot",
+  "lastCompletedTask": "3.1d-b1-raster-registration-contract",
+  "nextTask": "3.1d-b2-original-art-and-raster-composition",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "artpack-ci-green-relief-insufficient",
+  "checkpoint": "raster-contract-ci-green-no-image-composition",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -16,7 +16,7 @@
     "stage-2-visual-render-gate",
     "character-canon-visual-acceptance"
   ],
-  "lastVerifiedCommit": "a630b7e811b5968ce1bb45962762e2ab3d9b8a89",
+  "lastVerifiedCommit": "071d4947c808fa14b2d34140c535c21eb8dc9fde",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
