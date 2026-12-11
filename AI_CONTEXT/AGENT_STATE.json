@@ -3,20 +3,21 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b1-raster-registration-contract",
-  "nextTask": "3.1d-b2-original-art-and-raster-composition",
+  "lastCompletedTask": "3.1d-b2a-visible-raster-extraction-and-reconstruction",
+  "nextTask": "3.1d-b2b-hidden-area-reconstruction-and-binary-import",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "raster-contract-ci-green-no-image-composition",
+  "checkpoint": "visible-cutout-ci-green-real-neutral-reconstruction-verified",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
     "1.4-account-billing-and-main-ci",
     "render-approval-and-runtime-validation",
     "stage-2-visual-render-gate",
-    "character-canon-visual-acceptance"
+    "character-canon-visual-acceptance",
+    "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "071d4947c808fa14b2d34140c535c21eb8dc9fde",
+  "lastVerifiedCommit": "26f39de535e53fdbf3849b21189ccd74991b7db9",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-11"
