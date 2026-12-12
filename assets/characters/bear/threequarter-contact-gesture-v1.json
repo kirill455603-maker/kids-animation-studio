@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "baseUpper": "threequarter-upper-stride-v1.json",
+  "baseWaist": "threequarter-waist-underlap-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "paintOrder": [
+    "waist-underlap",
+    "far-leg",
+    "near-leg",
+    "far-arm",
+    "torso",
+    "near-arm"
+  ],
+  "motion": {
+    "frames": 25,
+    "peakFrame": 12,
+    "nearShoulder": -25,
+    "nearElbow": -36,
+    "interpolation": "smoothstep out and back",
+    "minAreaRatio": 0.3116829287747878,
+    "maxAreaRatio": 1.3539759994741303,
+    "minimumAllowedRatio": 0.2,
+    "stress": {
+      "shoulder": -30,
+      "elbow": -45,
+      "minAreaRatio": 0.1512430221037163
+    }
+  },
+  "rasterEvidence": {
+    "renderer": "independent Python/OpenCV replay, not CI",
+    "handMaskY": 455,
+    "torsoRegion": [
+      275,
+      360,
+      385,
+      500
+    ],
+    "alphaThreshold": 240,
+    "handTorsoOverlapByFrame": [
+      0,
+      0,
+      0,
+      0,
+      243,
+      841,
+      1617,
+      2461,
+      3302,
+      4011,
+      4320,
+      4399,
+      4400,
+      4399,
+      4320,
+      4011,
+      3302,
+      2461,
+      1617,
+      841,
+      243,
+      0,
+      0,
+      0,
+      0
+    ],
+    "frontMismatches": 0,
+    "connectedFrames": 25,
+    "minimumWaistAlpha": 255,
+    "files": {
+      "contact-gesture.gif": "42dc94199b03ff6cc007e56af9a5b9f236597903733b2592615863f9a524acb8",
+      "contact-poses.jpg": "7223c2d5c7df76eef42217d29f23a1bd7903de6bf581a4ee7be915ce93e780f2"
+    }
+  },
+  "limitations": [
+    "projected overlap only, not physical surface contact",
+    "single near arm, fixed wrist/fingers and stationary body",
+    "prior reconstructed torso texture reused; residual sleeve/cloth seams remain",
+    "no production pixel replay or visual acceptance"
+  ]
+}
