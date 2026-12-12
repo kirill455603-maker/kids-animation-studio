@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3",
+  "currentStage": "3.1R3b",
   "activeTask": null,
-  "lastCompletedTask": "3.1R2-bounded-continuous-arm-mesh-study",
-  "nextTask": "3.1R3-shoulder-knee-hand-and-hidden-art",
+  "lastCompletedTask": "3.1R3a-connected-shoulder-elbow-knee-study",
+  "nextTask": "3.1R3b-wrist-hand-occlusion-hidden-art-study",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-arm-mesh-60deg-ci68-green-isolated-art-study",
+  "checkpoint": "bear-connected-front-mesh-ci69-green-bounded-gesture",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -19,7 +19,7 @@
     "3.4b-adult-character-draft-until-bear-visual-gate",
     "other-character-art-rollout-until-bear-visual-gate"
   ],
-  "lastVerifiedCommit": "9ba7d3a85c000d57e2063a919ea0b3f6273537f1",
+  "lastVerifiedCommit": "10a9455346762e957e52953d82a14210a5eeeb03",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
