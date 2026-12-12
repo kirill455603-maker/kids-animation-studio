@@ -16,6 +16,7 @@ on:
       - 'scripts/raster-art-qa.mjs'
       - 'scripts/independent-atlas.mjs'
       - 'scripts/independent-atlas-registration.mjs'
+      - 'scripts/independent-pose-qa.mjs'
       - 'tests/foundation/**'
       - 'package.json'
       - 'package-lock.json'
