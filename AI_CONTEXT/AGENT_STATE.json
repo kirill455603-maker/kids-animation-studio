@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3b2c",
+  "currentStage": "3.1R3b2d",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3b2b-wrist-rigid-card-attachment",
-  "nextTask": "3.1R3b2c-two-arm-coordinated-prop-gesture",
+  "lastCompletedTask": "3.1R3b2c-two-arm-coordinated-prop-gesture",
+  "nextTask": "3.1R3b2d-prop-contact-release-pickup-transition",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-card-grip-ci87-green-visual-review-pending",
+  "checkpoint": "bear-two-hand-card-ci89-green-visual-review-pending",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "7ac52223543cfdcdc94bc7db2029185fa63d13bf",
+  "lastVerifiedCommit": "933ad983ac8e38f699e07ecedbb00d4243418d96",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
