@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "characterId": "rabbit",
+  "approved": false,
+  "sourceSha256": "0067362e7a961bfbb9d39ab826ab50abfb218528b8292be5fe99d870d170769e",
+  "layoutRevision": "independent-atlas-v1-draft",
+  "fps": 12,
+  "limits": {
+    "torso": [
+      -4,
+      4
+    ],
+    "head_shell": [
+      -6,
+      6
+    ],
+    "ear_l": [
+      -6,
+      6
+    ],
+    "ear_r": [
+      -6,
+      6
+    ],
+    "upper_arm_l": [
+      -8,
+      20
+    ],
+    "upper_arm_r": [
+      -20,
+      8
+    ],
+    "forearm_l": [
+      -20,
+      24
+    ],
+    "forearm_r": [
+      -24,
+      20
+    ],
+    "hand_l": [
+      -15,
+      15
+    ],
+    "hand_r": [
+      -15,
+      15
+    ],
+    "thigh_l": [
+      -10,
+      10
+    ],
+    "thigh_r": [
+      -10,
+      10
+    ],
+    "shin_l": [
+      -20,
+      20
+    ],
+    "shin_r": [
+      -20,
+      20
+    ],
+    "shoe_l": [
+      -6,
+      6
+    ],
+    "shoe_r": [
+      -6,
+      6
+    ],
+    "brow_l": [
+      -8,
+      8
+    ],
+    "brow_r": [
+      -8,
+      8
+    ],
+    "mouth": [
+      -3,
+      3
+    ]
+  },
+  "rules": [
+    {
+      "a": "shin_l",
+      "b": "thigh_l",
+      "neutralPixels": 1141,
+      "minPixels": 228,
+      "maxIncrease": 2282
+    },
+    {
+      "a": "shin_r",
+      "b": "thigh_r",
+      "neutralPixels": 1293,
+      "minPixels": 258,
+      "maxIncrease": 2586
+    },
+    {
+      "a": "thigh_l",
+      "b": "pelvis",
+      "neutralPixels": 4773,
+      "minPixels": 954,
+      "maxIncrease": 9546
+    },
+    {
+      "a": "thigh_r",
+      "b": "pelvis",
+      "neutralPixels": 4907,
+      "minPixels": 981,
+      "maxIncrease": 9814
+    },
+    {
+      "a": "shoe_l",
+      "b": "shin_l",
+      "neutralPixels": 1099,
+      "minPixels": 219,
+      "maxIncrease": 2198
+    },
+    {
+      "a": "shoe_r",
+      "b": "shin_r",
+      "neutralPixels": 1232,
+      "minPixels": 246,
+      "maxIncrease": 2464
+    },
+    {
+      "a": "forearm_l",
+      "b": "upper_arm_l",
+      "neutralPixels": 580,
+      "minPixels": 116,
+      "maxIncrease": 1160
+    },
+    {
+      "a": "forearm_r",
+      "b": "upper_arm_r",
+      "neutralPixels": 591,
+      "minPixels": 118,
+      "maxIncrease": 1182
+    },
+    {
+      "a": "hand_l",
+      "b": "forearm_l",
+      "neutralPixels": 265,
+      "minPixels": 53,
+      "maxIncrease": 530
+    },
+    {
+      "a": "hand_r",
+      "b": "forearm_r",
+      "neutralPixels": 353,
+      "minPixels": 70,
+      "maxIncrease": 706
+    },
+    {
+      "a": "upper_arm_l",
+      "b": "torso",
+      "neutralPixels": 1465,
+      "minPixels": 293,
+      "maxIncrease": 2930
+    },
+    {
+      "a": "upper_arm_r",
+      "b": "torso",
+      "neutralPixels": 1494,
+      "minPixels": 298,
+      "maxIncrease": 2988
+    },
+    {
+      "a": "torso",
+      "b": "pelvis",
+      "neutralPixels": 5756,
+      "minPixels": 1151,
+      "maxIncrease": 11512
+    },
+    {
+      "a": "ear_l",
+      "b": "head_shell",
+      "neutralPixels": 556,
+      "minPixels": 111,
+      "maxIncrease": 1112
+    },
+    {
+      "a": "ear_r",
+      "b": "head_shell",
+      "neutralPixels": 634,
+      "minPixels": 126,
+      "maxIncrease": 1268
+    },
+    {
+      "a": "head_shell",
+      "b": "torso",
+      "neutralPixels": 1728,
+      "minPixels": 345,
+      "maxIncrease": 3456
+    },
+    {
+      "a": "eye_l",
+      "b": "head_shell",
+      "neutralPixels": 2005,
+      "minPixels": 401,
+      "maxIncrease": 4010
+    },
+    {
+      "a": "eye_r",
+      "b": "head_shell",
+      "neutralPixels": 1980,
+      "minPixels": 396,
+      "maxIncrease": 3960
+    },
+    {
+      "a": "brow_l",
+      "b": "head_shell",
+      "neutralPixels": 615,
+      "minPixels": 123,
+      "maxIncrease": 1230
+    },
+    {
+      "a": "brow_r",
+      "b": "head_shell",
+      "neutralPixels": 650,
+      "minPixels": 130,
+      "maxIncrease": 1300
+    },
+    {
+      "a": "muzzle",
+      "b": "head_shell",
+      "neutralPixels": 5842,
+      "minPixels": 1168,
+      "maxIncrease": 11684
+    },
+    {
+      "a": "nose",
+      "b": "muzzle",
+      "neutralPixels": 904,
+      "minPixels": 180,
+      "maxIncrease": 1808
+    },
+    {
+      "a": "mouth",
+      "b": "muzzle",
+      "neutralPixels": 746,
+      "minPixels": 149,
+      "maxIncrease": 1492
+    },
+    {
+      "a": "hand_l",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "hand_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_l",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_r",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_l",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_r",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "thigh_l",
+      "b": "thigh_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shin_l",
+      "b": "shin_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shoe_l",
+      "b": "shoe_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "thigh_l",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "thigh_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "head_shell",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "head_shell",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "ear_l",
+      "b": "ear_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "ear_l",
+      "b": "eye_l",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "ear_r",
+      "b": "eye_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    }
+  ],
+  "clips": [
+    {
+      "id": "question-gesture",
+      "durationFrames": 25,
+      "tracks": [
+        {
+          "jointId": "upper_arm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 12
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "forearm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 15
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "hand_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 5
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curious-ears",
+      "durationFrames": 25,
+      "tracks": [
+        {
+          "jointId": "ear_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": -4
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "ear_r",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 4
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "brow_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": -5
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "brow_r",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 5
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parallel": {
+    "id": "question-combined",
+    "clips": [
+      "question-gesture",
+      "curious-ears"
+    ]
+  },
+  "actualEvidence": {
+    "environment": "v22.16.0",
+    "supportedPoints": 24,
+    "minJointAlpha": 210,
+    "minParentOverlap": 265,
+    "checkedFrames": 25,
+    "pairsPerFrame": 42,
+    "pairChecks": 1050,
+    "failedFrames": 0,
+    "failures": [],
+    "neutralReturnExact": true,
+    "selectedFramePngSha256": {
+      "0": "d5eb8349995b3ea60db90c47d3b59c3d4e5eb59cd68e13401bd585e32ce30474",
+      "6": "e4813f21a4fdf64021acc098b2061dac14d633e21ba3983e391246ea8ffe53e3",
+      "12": "838c512d756d1dd7c7ae530aa886613cfdd69012e87b02a90029a872eba3e004",
+      "18": "e4813f21a4fdf64021acc098b2061dac14d633e21ba3983e391246ea8ffe53e3",
+      "24": "d5eb8349995b3ea60db90c47d3b59c3d4e5eb59cd68e13401bd585e32ce30474"
+    }
+  },
+  "rejectedStudy": {
+    "earAngles": {
+      "ear_l": 4,
+      "ear_r": -4
+    },
+    "checkedFrames": 25,
+    "failedFrames": 19,
+    "failedFrameRange": [
+      3,
+      21
+    ],
+    "reason": "collision-increase:ear_l/ear_r"
+  },
+  "limitations": [
+    "Actual artwork checked in chat, not CI inputs.",
+    "One trajectory and selected projected pairs only.",
+    "Visual canon, additional views, full motion and asset persistence open."
+  ]
+}
