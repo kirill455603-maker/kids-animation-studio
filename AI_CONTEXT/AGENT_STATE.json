@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3b2b",
+  "currentStage": "3.1R3b2c",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3b2a-bounded-layered-near-arm-contact",
-  "nextTask": "3.1R3b2b-wrist-and-prop-attachment-occlusion",
+  "lastCompletedTask": "3.1R3b2b-wrist-rigid-card-attachment",
+  "nextTask": "3.1R3b2c-two-arm-coordinated-prop-gesture",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-contact-gesture-ci85-green-waist-preserved",
+  "checkpoint": "bear-card-grip-ci87-green-visual-review-pending",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "e7dd9d997f33ffbaaf658fc99d166b7fc3669afa",
+  "lastVerifiedCommit": "7ac52223543cfdcdc94bc7db2029185fa63d13bf",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
