@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "layoutRevision": "independent-atlas-v2-draft",
+  "layoutGitBlob": "99be8d7364cc2620dd40cabb91f16a3e1d7f931c",
+  "sourceSha256": "c02b2b72727ec527e1798457f8db24bb3ad13bbd8057dcd2c2961d1c326bc986",
+  "approved": false,
+  "scope": "provisional 2D screen-space controls; untested combinations may fail",
+  "alphaThreshold": 128,
+  "limits": {
+    "torso": [
+      -5,
+      5
+    ],
+    "head_shell": [
+      -8,
+      8
+    ],
+    "upper_arm_l": [
+      -10,
+      25
+    ],
+    "upper_arm_r": [
+      -25,
+      10
+    ],
+    "forearm_l": [
+      -30,
+      30
+    ],
+    "forearm_r": [
+      -30,
+      30
+    ],
+    "hand_l": [
+      -20,
+      20
+    ],
+    "hand_r": [
+      -20,
+      20
+    ],
+    "thigh_l": [
+      -12,
+      12
+    ],
+    "thigh_r": [
+      -12,
+      12
+    ],
+    "shin_l": [
+      -25,
+      25
+    ],
+    "shin_r": [
+      -25,
+      25
+    ],
+    "shoe_l": [
+      -8,
+      8
+    ],
+    "shoe_r": [
+      -8,
+      8
+    ],
+    "brow_l": [
+      -12,
+      12
+    ],
+    "brow_r": [
+      -12,
+      12
+    ],
+    "mouth": [
+      -5,
+      5
+    ]
+  },
+  "rules": [
+    {
+      "a": "shin_l",
+      "b": "thigh_l",
+      "neutralPixels": 1355,
+      "minPixels": 271,
+      "maxIncrease": 2710
+    },
+    {
+      "a": "shin_r",
+      "b": "thigh_r",
+      "neutralPixels": 1361,
+      "minPixels": 272,
+      "maxIncrease": 2722
+    },
+    {
+      "a": "thigh_l",
+      "b": "pelvis",
+      "neutralPixels": 4528,
+      "minPixels": 905,
+      "maxIncrease": 9056
+    },
+    {
+      "a": "thigh_r",
+      "b": "pelvis",
+      "neutralPixels": 4578,
+      "minPixels": 915,
+      "maxIncrease": 9156
+    },
+    {
+      "a": "shoe_l",
+      "b": "shin_l",
+      "neutralPixels": 1564,
+      "minPixels": 312,
+      "maxIncrease": 3128
+    },
+    {
+      "a": "shoe_r",
+      "b": "shin_r",
+      "neutralPixels": 1665,
+      "minPixels": 333,
+      "maxIncrease": 3330
+    },
+    {
+      "a": "forearm_l",
+      "b": "upper_arm_l",
+      "neutralPixels": 529,
+      "minPixels": 105,
+      "maxIncrease": 1058
+    },
+    {
+      "a": "forearm_r",
+      "b": "upper_arm_r",
+      "neutralPixels": 549,
+      "minPixels": 109,
+      "maxIncrease": 1098
+    },
+    {
+      "a": "hand_l",
+      "b": "forearm_l",
+      "neutralPixels": 496,
+      "minPixels": 99,
+      "maxIncrease": 992
+    },
+    {
+      "a": "hand_r",
+      "b": "forearm_r",
+      "neutralPixels": 559,
+      "minPixels": 111,
+      "maxIncrease": 1118
+    },
+    {
+      "a": "upper_arm_l",
+      "b": "torso",
+      "neutralPixels": 1884,
+      "minPixels": 376,
+      "maxIncrease": 3768
+    },
+    {
+      "a": "upper_arm_r",
+      "b": "torso",
+      "neutralPixels": 1939,
+      "minPixels": 387,
+      "maxIncrease": 3878
+    },
+    {
+      "a": "torso",
+      "b": "pelvis",
+      "neutralPixels": 5932,
+      "minPixels": 1186,
+      "maxIncrease": 11864
+    },
+    {
+      "a": "ear_l",
+      "b": "head_shell",
+      "neutralPixels": 1925,
+      "minPixels": 385,
+      "maxIncrease": 3850
+    },
+    {
+      "a": "ear_r",
+      "b": "head_shell",
+      "neutralPixels": 2085,
+      "minPixels": 417,
+      "maxIncrease": 4170
+    },
+    {
+      "a": "head_shell",
+      "b": "torso",
+      "neutralPixels": 2828,
+      "minPixels": 565,
+      "maxIncrease": 5656
+    },
+    {
+      "a": "eye_l",
+      "b": "head_shell",
+      "neutralPixels": 2636,
+      "minPixels": 527,
+      "maxIncrease": 5272
+    },
+    {
+      "a": "eye_r",
+      "b": "head_shell",
+      "neutralPixels": 2673,
+      "minPixels": 534,
+      "maxIncrease": 5346
+    },
+    {
+      "a": "brow_l",
+      "b": "head_shell",
+      "neutralPixels": 762,
+      "minPixels": 152,
+      "maxIncrease": 1524
+    },
+    {
+      "a": "brow_r",
+      "b": "head_shell",
+      "neutralPixels": 751,
+      "minPixels": 150,
+      "maxIncrease": 1502
+    },
+    {
+      "a": "muzzle",
+      "b": "head_shell",
+      "neutralPixels": 8212,
+      "minPixels": 1642,
+      "maxIncrease": 16424
+    },
+    {
+      "a": "nose",
+      "b": "muzzle",
+      "neutralPixels": 1358,
+      "minPixels": 271,
+      "maxIncrease": 2716
+    },
+    {
+      "a": "mouth",
+      "b": "muzzle",
+      "neutralPixels": 624,
+      "minPixels": 124,
+      "maxIncrease": 1248
+    },
+    {
+      "a": "hand_l",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "hand_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_l",
+      "b": "torso",
+      "neutralPixels": 40,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_r",
+      "b": "torso",
+      "neutralPixels": 26,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_l",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_r",
+      "b": "pelvis",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "thigh_l",
+      "b": "thigh_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shin_l",
+      "b": "shin_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shoe_l",
+      "b": "shoe_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "thigh_l",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "thigh_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "head_shell",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "head_shell",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    }
+  ],
+  "poses": [
+    {
+      "id": "neutral",
+      "angles": {},
+      "pngSha256": "78c5647bfa99149d986f606f5dd514e0d0eb49f693ea954ab1d3d129efe28c49",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "wrist-turn",
+      "angles": {
+        "hand_l": 20,
+        "hand_r": -20
+      },
+      "pngSha256": "91f8fca17f0e6866db9d01d7dc7d106c368c45b203ae470eb079af425ceae78c",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "leg-flex",
+      "angles": {
+        "thigh_l": 12,
+        "shin_l": -25
+      },
+      "pngSha256": "4e1f8c5877c5919143a6111a1e3d38d2c0e639b476402f6561f38e194c81b21e",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "arm-gesture",
+      "angles": {
+        "upper_arm_l": 18,
+        "forearm_l": 24,
+        "hand_l": 8
+      },
+      "pngSha256": "2e0b58177061bc2623f0f1aa7c2ef8028feed79a4ce2bdac97fc6fbeb28753d3",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "face-expression",
+      "angles": {
+        "brow_l": -12,
+        "brow_r": 12,
+        "mouth": 5
+      },
+      "pngSha256": "741d8845d9eba658032db6bda1c2f0a3865f1769bb4b5d1fb7ec215ae6b59d7a",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "head-tilt",
+      "angles": {
+        "head_shell": 8
+      },
+      "pngSha256": "d34ccd639fe30c3ebb3d5d1cdc1f147dc78f7f77581685684db5a0aa0a7f49dc",
+      "expectedLimitViolations": 0,
+      "expectedOverlapViolations": 0
+    },
+    {
+      "id": "stress-inward",
+      "angles": {
+        "upper_arm_l": -35,
+        "upper_arm_r": 35,
+        "forearm_l": -20,
+        "forearm_r": 20
+      },
+      "pngSha256": "b78bf3a2a78314af3fd980d6f567a843e76bd078d12695028a81eeb04e2ded8e",
+      "expectedLimitViolations": 2,
+      "expectedOverlapViolations": 11
+    }
+  ],
+  "actualEvidence": {
+    "environment": "chat-node-22.16.0",
+    "ciRun": 48959667014,
+    "ciTests": 137,
+    "qaGitBlob": "312d8e9636c439aba18deae354c66063eadf68c1",
+    "supportedPoints": 24,
+    "supportedParentChildPairs": 23,
+    "minJointAlpha": 248,
+    "minNeutralJointOverlap": 496,
+    "ordinaryPosesPassed": 6,
+    "stressRejected": true,
+    "stressLimitViolations": 2,
+    "stressOverlapViolations": 11
+  }
+}
