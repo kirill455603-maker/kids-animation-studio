@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.4a",
+  "currentStage": "3.4a2",
   "activeTask": null,
-  "lastCompletedTask": "3.3a-rabbit-independent-art-and-rig-adaptation",
-  "nextTask": "3.4a-fox-independent-art-tail-rig-adaptation",
+  "lastCompletedTask": "3.4a1-generic-atlas-and-synthetic-tail-rig",
+  "nextTask": "3.4a2-fox-valid-art-atlas-registration-and-real-pose-qa",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "rabbit-24-part-shared-rig-ci-green-25-real-frames",
+  "checkpoint": "generic-atlas-ci-green-fox-art-generation-rejected",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "0b7457c04c9117b54a9c36c73448353793b0913a",
+  "lastVerifiedCommit": "0f6276231a9b5fc9cfc6fbcca070bca7a94cd02d",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
