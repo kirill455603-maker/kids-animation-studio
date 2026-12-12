@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "study": "independent-bear-atlas-v1",
+  "verifiedCommit": "6d39c4e88055de94e7d5906746a8f3cb99b5de2a",
+  "ciRuns": [
+    {
+      "id": 48898469120,
+      "tests": 127
+    },
+    {
+      "id": 48937715299,
+      "tests": 132
+    }
+  ],
+  "actualArtCheck": {
+    "environment": "chat-node-22.16.0",
+    "sourceSha256": "c02b2b72727ec527e1798457f8db24bb3ad13bbd8057dcd2c2961d1c326bc986",
+    "atlas": {
+      "width": 1024,
+      "height": 1536
+    },
+    "canvas": {
+      "width": 480,
+      "height": 640
+    },
+    "gitBlobs": {
+      "extractor": "22af6323583ba87c652620a5381ac09d9a8bc669",
+      "registration": "d33a8bc5eb62e9e8f911aadf79c1e9219704f690",
+      "codec": "672a3e8f17e71b7ff811c0cc2b833a9be73cf2d0",
+      "compositor": "6bbcfed12a30fb0fa7ab199a637317629a10354f",
+      "layout": "65a0f18de7e6d966b8d703abe5ad233a0d2a9e32"
+    },
+    "independentParts": 24,
+    "exactExtractedPngs": 24,
+    "rootCount": 1,
+    "supportedChildParentPairs": 23,
+    "supportedRootAndJointPoints": 24,
+    "minJointAlpha": 252,
+    "deterministicPoseRenders": 5,
+    "posePngSha256": {
+      "neutral-node": "fc10cd077a703a1100cf7505c66cb7cc8a3be4ee4c25ba085757d1f813fa71f6",
+      "wrist-turn": "6844a9382133d7acdd16bd7cf57b6d7cf9f6002f9cc80c9ebc12038c81a89405",
+      "leg-flex": "2493a538ceec0c487f5a9cc832dc9dfeeab3a31c450e1a402e2ef8e0b4a25029",
+      "arm-gesture": "3a632a93026c5b4d9e17950a6e69ca6c76210df6d94d368389fa764e517408ee",
+      "face-expression": "a16fcea6830a158bf5805d5959f6cd6a98815c6f325edb2a48cd0afa9bc7ea9a"
+    }
+  },
+  "visualReview": {
+    "approved": false,
+    "notes": [
+      "Independent face and limbs compose without the previous cutout holes in tested static poses.",
+      "Visible knee cuffs, duplicated sleeve contours and segmented arm shapes remain.",
+      "Point support does not establish collision-free motion or approved anatomical overlaps."
+    ]
+  },
+  "assetStorage": "external-chat-bundle",
+  "productionApproved": false
+}
