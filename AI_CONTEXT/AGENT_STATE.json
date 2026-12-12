@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1",
+  "currentStage": "3.2a",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b2c2-independent-atlas-extraction-and-registration",
-  "nextTask": "3.1d-b2b2c3-bounded-clothing-refinement-and-pose-limits",
+  "lastCompletedTask": "3.1d-b2b2c3-clothing-registration-and-pose-qa",
+  "nextTask": "3.2a-rig-keyframe-interpolation-and-frame-qa",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "24-part-atlas-registered-real-poses-ci-green-visual-gate-open",
+  "checkpoint": "24-part-v2-six-pose-qa-green-stress-rejected-visual-gate-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "6d39c4e88055de94e7d5906746a8f3cb99b5de2a",
+  "lastVerifiedCommit": "4930a2683f5fb38d2c06e47380528bbd778969ab",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
