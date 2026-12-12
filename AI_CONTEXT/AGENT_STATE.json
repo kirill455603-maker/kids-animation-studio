@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b2c1-independent-art-contract-and-alpha-qa",
-  "nextTask": "3.1d-b2b2c2-independent-atlas-and-registration",
+  "lastCompletedTask": "3.1d-b2b2c2-independent-atlas-extraction-and-registration",
+  "nextTask": "3.1d-b2b2c3-bounded-clothing-refinement-and-pose-limits",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "art-qa-green-real-regression-confirmed",
+  "checkpoint": "24-part-atlas-registered-real-poses-ci-green-visual-gate-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "09b5093a5045fe0992089baf09d5828d28220012",
+  "lastVerifiedCommit": "6d39c4e88055de94e7d5906746a8f3cb99b5de2a",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
