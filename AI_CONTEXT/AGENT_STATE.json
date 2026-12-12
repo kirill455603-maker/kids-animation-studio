@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3b2",
+  "currentStage": "3.1R3a-leg-visual",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3b1-wrist-and-projected-core-overlap-audit",
-  "nextTask": "3.1R3b2-arm-layer-hidden-body-underpaint-occlusion",
+  "lastCompletedTask": "3.1R3a-leg-recovery-frontal-hip-knee-ankle-study",
+  "nextTask": "3.1R3a-leg-visual-three-quarter-flexion-foot-contact",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-wrist-ci71-green-bounded-gesture-inward-contact-rejected",
+  "checkpoint": "bear-frontal-leg-chain-ci72-green-visual-knee-gate-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,9 +17,10 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository",
     "3.4b-adult-character-draft-until-bear-visual-gate",
-    "other-character-art-rollout-until-bear-visual-gate"
+    "other-character-art-rollout-until-bear-visual-gate",
+    "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "5738809e419c0152af3b94aa0c47da2e6f4fe5f3",
+  "lastVerifiedCommit": "0ef994ca0a3b561c2487bd0ca955490ba3c7d2ab",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
