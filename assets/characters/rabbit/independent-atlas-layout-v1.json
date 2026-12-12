@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "characterId": "rabbit",
+  "revision": "independent-atlas-v1-draft",
+  "approved": false,
+  "sourceSha256": "0067362e7a961bfbb9d39ab826ab50abfb218528b8292be5fe99d870d170769e",
+  "atlas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "canvas": {
+    "width": 480,
+    "height": 640
+  },
+  "assetStorage": "external-chat-bundle",
+  "layers": [
+    {
+      "id": "shin_l",
+      "parentId": "thigh_l",
+      "x": 171,
+      "y": 508,
+      "width": 62,
+      "pivot": {
+        "x": 202,
+        "y": 524
+      },
+      "atlasRect": {
+        "x": 547,
+        "y": 822,
+        "width": 173,
+        "height": 243
+      },
+      "externalPngSha256": "a98a6ff82eeb6088dd79a36dc29b4c045eea38b883f4016ac489b08c40b50b5b"
+    },
+    {
+      "id": "shin_r",
+      "parentId": "thigh_r",
+      "x": 247,
+      "y": 508,
+      "width": 62,
+      "pivot": {
+        "x": 278,
+        "y": 524
+      },
+      "atlasRect": {
+        "x": 796,
+        "y": 822,
+        "width": 170,
+        "height": 243
+      },
+      "externalPngSha256": "a652f27cd575906d146e08e7f27c6a20dea681945fd64163d9c29d907f029741"
+    },
+    {
+      "id": "thigh_l",
+      "parentId": "pelvis",
+      "x": 167,
+      "y": 442,
+      "width": 72,
+      "pivot": {
+        "x": 203,
+        "y": 463
+      },
+      "atlasRect": {
+        "x": 21,
+        "y": 812,
+        "width": 199,
+        "height": 261
+      },
+      "externalPngSha256": "f3cf95aaae31f95950c80b0bd762d22cdb5ebf82584a72740c1afcd8552b2f66"
+    },
+    {
+      "id": "thigh_r",
+      "parentId": "pelvis",
+      "x": 241,
+      "y": 442,
+      "width": 72,
+      "pivot": {
+        "x": 277,
+        "y": 463
+      },
+      "atlasRect": {
+        "x": 291,
+        "y": 812,
+        "width": 195,
+        "height": 261
+      },
+      "externalPngSha256": "1297528bfbc56c21cdc1927af3bf024da60808dc42fa28a73678bfc1d5441995"
+    },
+    {
+      "id": "shoe_l",
+      "parentId": "shin_l",
+      "x": 154,
+      "y": 568,
+      "width": 84,
+      "pivot": {
+        "x": 201,
+        "y": 584
+      },
+      "atlasRect": {
+        "x": 12,
+        "y": 1101,
+        "width": 220,
+        "height": 184
+      },
+      "externalPngSha256": "5f00040f897fe7be1e81bcee2cc98bf6a1bd068608a1ace859af3dd5d6dd6339"
+    },
+    {
+      "id": "shoe_r",
+      "parentId": "shin_r",
+      "x": 242,
+      "y": 568,
+      "width": 84,
+      "pivot": {
+        "x": 279,
+        "y": 584
+      },
+      "atlasRect": {
+        "x": 278,
+        "y": 1100,
+        "width": 216,
+        "height": 185
+      },
+      "externalPngSha256": "da0b782af1486f21fac05df6197db2bc0289388857e671669b98eaa9e330c065"
+    },
+    {
+      "id": "pelvis",
+      "parentId": null,
+      "x": 164,
+      "y": 389,
+      "width": 152,
+      "pivot": {
+        "x": 240,
+        "y": 409
+      },
+      "atlasRect": {
+        "x": 521,
+        "y": 58,
+        "width": 232,
+        "height": 214
+      },
+      "externalPngSha256": "caaad34ab1021a8b8d8a56e8f0fff8c1a531d313b211c0918b1b35a8042725d0"
+    },
+    {
+      "id": "forearm_l",
+      "parentId": "upper_arm_l",
+      "x": 113,
+      "y": 359,
+      "width": 58,
+      "pivot": {
+        "x": 150,
+        "y": 375
+      },
+      "atlasRect": {
+        "x": 33,
+        "y": 565,
+        "width": 171,
+        "height": 231
+      },
+      "externalPngSha256": "6dc521f67688fc2c4ab9ebf39c005aeb067516659d816ddfd0ab168deb934817"
+    },
+    {
+      "id": "forearm_r",
+      "parentId": "upper_arm_r",
+      "x": 309,
+      "y": 359,
+      "width": 58,
+      "pivot": {
+        "x": 330,
+        "y": 375
+      },
+      "atlasRect": {
+        "x": 299,
+        "y": 565,
+        "width": 168,
+        "height": 231
+      },
+      "externalPngSha256": "bb3d772c45565041f74cfefc28141591cc647c7257cffd7cb33daa791c53a287"
+    },
+    {
+      "id": "hand_l",
+      "parentId": "forearm_l",
+      "x": 101,
+      "y": 420,
+      "width": 63,
+      "pivot": {
+        "x": 134,
+        "y": 435
+      },
+      "atlasRect": {
+        "x": 515,
+        "y": 577,
+        "width": 204,
+        "height": 217
+      },
+      "externalPngSha256": "e19a554d59e7981dea700dba0e956c592f12d322f334b9188ffac54aa8025974"
+    },
+    {
+      "id": "hand_r",
+      "parentId": "forearm_r",
+      "x": 316,
+      "y": 420,
+      "width": 63,
+      "pivot": {
+        "x": 346,
+        "y": 435
+      },
+      "atlasRect": {
+        "x": 788,
+        "y": 577,
+        "width": 210,
+        "height": 217
+      },
+      "externalPngSha256": "d372c6a239186cb49562c93b6db1b14793e6bf6f68c51ed4b07bb53331d35867"
+    },
+    {
+      "id": "upper_arm_l",
+      "parentId": "torso",
+      "x": 126,
+      "y": 297,
+      "width": 67,
+      "pivot": {
+        "x": 177,
+        "y": 315
+      },
+      "atlasRect": {
+        "x": 530,
+        "y": 307,
+        "width": 177,
+        "height": 233
+      },
+      "externalPngSha256": "bc4118ba9aa8f4b72fd58738f6c06b672d4a3f55814566997db2287c622d4cb1"
+    },
+    {
+      "id": "upper_arm_r",
+      "parentId": "torso",
+      "x": 287,
+      "y": 297,
+      "width": 67,
+      "pivot": {
+        "x": 303,
+        "y": 315
+      },
+      "atlasRect": {
+        "x": 810,
+        "y": 307,
+        "width": 177,
+        "height": 233
+      },
+      "externalPngSha256": "040d3fb8a84615e42d635d52cd92432a09e8ee07c3cc3cb9508ebcddd6ffa424"
+    },
+    {
+      "id": "torso",
+      "parentId": "pelvis",
+      "x": 149,
+      "y": 270,
+      "width": 182,
+      "pivot": {
+        "x": 240,
+        "y": 413
+      },
+      "atlasRect": {
+        "x": 277,
+        "y": 50,
+        "width": 231,
+        "height": 223
+      },
+      "externalPngSha256": "f4ec7e98bb7f8831ead199d29b9d23a357f425bdd74f38330c66962840f85a5c"
+    },
+    {
+      "id": "ear_l",
+      "parentId": "head_shell",
+      "x": 137,
+      "y": 16,
+      "width": 105,
+      "pivot": {
+        "x": 193,
+        "y": 134
+      },
+      "atlasRect": {
+        "x": 17,
+        "y": 305,
+        "width": 184,
+        "height": 260
+      },
+      "externalPngSha256": "1f0a492094866983f6d9eaa6954cc1cafda64c748c3edbd11def788f49f56333"
+    },
+    {
+      "id": "ear_r",
+      "parentId": "head_shell",
+      "x": 238,
+      "y": 16,
+      "width": 105,
+      "pivot": {
+        "x": 293,
+        "y": 143
+      },
+      "atlasRect": {
+        "x": 303,
+        "y": 305,
+        "width": 184,
+        "height": 261
+      },
+      "externalPngSha256": "fa73ed4e6ba74e3d8e110303bcd8963068e2af71d67445499b74f36599faa954"
+    },
+    {
+      "id": "head_shell",
+      "parentId": "torso",
+      "x": 137,
+      "y": 99,
+      "width": 206,
+      "pivot": {
+        "x": 240,
+        "y": 282
+      },
+      "atlasRect": {
+        "x": 12,
+        "y": 27,
+        "width": 260,
+        "height": 253
+      },
+      "externalPngSha256": "cb6a7c15afca4d1fc7bddc124ddebf638943281e067d16210e3dcd624980a29a"
+    },
+    {
+      "id": "eye_l",
+      "parentId": "head_shell",
+      "x": 176,
+      "y": 180,
+      "width": 51,
+      "pivot": {
+        "x": 201.5,
+        "y": 205.5
+      },
+      "atlasRect": {
+        "x": 542,
+        "y": 1103,
+        "width": 169,
+        "height": 169
+      },
+      "externalPngSha256": "7cfe4ffa7563632080db4f72cfb8ccdd52a9365d04ff5af3328fe2500a487580"
+    },
+    {
+      "id": "eye_r",
+      "parentId": "head_shell",
+      "x": 253,
+      "y": 180,
+      "width": 51,
+      "pivot": {
+        "x": 278.5,
+        "y": 205.5
+      },
+      "atlasRect": {
+        "x": 801,
+        "y": 1103,
+        "width": 170,
+        "height": 170
+      },
+      "externalPngSha256": "bf5bccc851a87a549d2243f9854b4eddc6c8f36e704b7a649582a3ccc92ebb90"
+    },
+    {
+      "id": "brow_l",
+      "parentId": "head_shell",
+      "x": 176,
+      "y": 154,
+      "width": 50,
+      "pivot": {
+        "x": 201,
+        "y": 169
+      },
+      "atlasRect": {
+        "x": 21,
+        "y": 1360,
+        "width": 208,
+        "height": 114
+      },
+      "externalPngSha256": "70b1eb13c632a6218cb28eb9f6597ba5e8cd868f06a9423a367dde2112e27c34"
+    },
+    {
+      "id": "brow_r",
+      "parentId": "head_shell",
+      "x": 254,
+      "y": 154,
+      "width": 50,
+      "pivot": {
+        "x": 279,
+        "y": 169
+      },
+      "atlasRect": {
+        "x": 281,
+        "y": 1361,
+        "width": 205,
+        "height": 113
+      },
+      "externalPngSha256": "35b73de2439ecfcb1bbb79118aef9907f7d543ed117f2cfc111b4f518360e3ca"
+    },
+    {
+      "id": "muzzle",
+      "parentId": "head_shell",
+      "x": 184,
+      "y": 216,
+      "width": 112,
+      "pivot": {
+        "x": 240,
+        "y": 250
+      },
+      "atlasRect": {
+        "x": 776,
+        "y": 122,
+        "width": 234,
+        "height": 142
+      },
+      "externalPngSha256": "06dffed72e85ff321850929a764f816603a3a12869bd5dad357919a54dd64141"
+    },
+    {
+      "id": "nose",
+      "parentId": "muzzle",
+      "x": 219,
+      "y": 222,
+      "width": 42,
+      "pivot": {
+        "x": 240,
+        "y": 237
+      },
+      "atlasRect": {
+        "x": 545,
+        "y": 1362,
+        "width": 154,
+        "height": 113
+      },
+      "externalPngSha256": "1db7ff72f0fb519f84e3ed19576b84758c74161ff1f65537862ba6fab458e1ee"
+    },
+    {
+      "id": "mouth",
+      "parentId": "muzzle",
+      "x": 216,
+      "y": 251,
+      "width": 48,
+      "pivot": {
+        "x": 240,
+        "y": 262
+      },
+      "atlasRect": {
+        "x": 768,
+        "y": 1362,
+        "width": 209,
+        "height": 131
+      },
+      "externalPngSha256": "b0c55830f2b0cf290fed1a2ab734f3dd9cc4db07c0135ea747d858de0de23aa7"
+    }
+  ]
+}
