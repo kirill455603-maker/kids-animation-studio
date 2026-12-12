@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3b2",
+  "currentStage": "3.1R3b2b",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3a-waist-seam-repair-root-anchored-underlap",
-  "nextTask": "3.1R3b2-arm-layer-hidden-body-underpaint-contact-gesture",
+  "lastCompletedTask": "3.1R3b2a-bounded-layered-near-arm-contact",
+  "nextTask": "3.1R3b2b-wrist-and-prop-attachment-occlusion",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-waist-alpha-seam-fixed-ci84-green-owner-review-pending",
+  "checkpoint": "bear-contact-gesture-ci85-green-waist-preserved",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "6f0d9431b211b1abdd5f7c4e508ff688fd0d01d6",
+  "lastVerifiedCommit": "e7dd9d997f33ffbaaf658fc99d166b7fc3669afa",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
