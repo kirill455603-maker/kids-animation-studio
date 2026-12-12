@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "revision": "whole-master-v1-arm-mesh-study",
+  "approved": false,
+  "sourceSha256": "b80c6a71a2b7ab39184659d759b5570c5d420eee905c0cfc7afb6cdd76d46ab9",
+  "sourceResizedSize": [
+    512,
+    768
+  ],
+  "canvas": {
+    "width": 640,
+    "height": 768
+  },
+  "paddingX": 64,
+  "polygonInResizedSource": [
+    [
+      45,
+      325
+    ],
+    [
+      143,
+      293
+    ],
+    [
+      175,
+      305
+    ],
+    [
+      188,
+      319
+    ],
+    [
+      195,
+      338
+    ],
+    [
+      199,
+      354
+    ],
+    [
+      196,
+      369
+    ],
+    [
+      190,
+      385
+    ],
+    [
+      181,
+      399
+    ],
+    [
+      176,
+      414
+    ],
+    [
+      151,
+      437
+    ],
+    [
+      136,
+      450
+    ],
+    [
+      136,
+      495
+    ],
+    [
+      116,
+      539
+    ],
+    [
+      45,
+      545
+    ]
+  ],
+  "alphaThreshold": 16,
+  "shoulder": [
+    229,
+    344
+  ],
+  "elbow": [
+    190,
+    411
+  ],
+  "grid": {
+    "columns": 19,
+    "rows": 37,
+    "step": 8,
+    "startAlong": -48,
+    "startAcross": -72,
+    "activeTriangleRuns": [
+      [
+        15,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        49,
+        9
+      ],
+      [
+        84,
+        12
+      ],
+      [
+        120,
+        14
+      ],
+      [
+        156,
+        16
+      ],
+      [
+        192,
+        16
+      ],
+      [
+        227,
+        19
+      ],
+      [
+        263,
+        19
+      ],
+      [
+        298,
+        20
+      ],
+      [
+        334,
+        20
+      ],
+      [
+        370,
+        20
+      ],
+      [
+        406,
+        1
+      ],
+      [
+        408,
+        18
+      ],
+      [
+        443,
+        19
+      ],
+      [
+        478,
+        20
+      ],
+      [
+        514,
+        19
+      ],
+      [
+        550,
+        19
+      ],
+      [
+        585,
+        19
+      ],
+      [
+        621,
+        19
+      ],
+      [
+        657,
+        19
+      ],
+      [
+        693,
+        18
+      ],
+      [
+        729,
+        19
+      ],
+      [
+        765,
+        19
+      ],
+      [
+        801,
+        21
+      ],
+      [
+        836,
+        22
+      ],
+      [
+        872,
+        21
+      ],
+      [
+        908,
+        18
+      ],
+      [
+        945,
+        19
+      ],
+      [
+        982,
+        18
+      ],
+      [
+        1018,
+        19
+      ],
+      [
+        1056,
+        16
+      ],
+      [
+        1094,
+        13
+      ],
+      [
+        1132,
+        1
+      ],
+      [
+        1134,
+        7
+      ]
+    ]
+  },
+  "vertexCount": 325,
+  "triangleCount": 551,
+  "selectedBlendWidth": 96,
+  "provisionalBendRange": [
+    0,
+    60
+  ],
+  "localArtworkStudy": {
+    "renderer": "independent Python/OpenCV raster experiment, not CI or production renderer",
+    "neutralRgbaDifferentPixels": 0,
+    "armPngSha256": "1ed954a9b0133da090427a237ede9ef226c42205700d9fb118d39601b200123c",
+    "comparisonJpgSha256": "5c028c4437703005745790f5179e86a6e30e154ec76b8b3794f46c5f80873f52",
+    "measurements": [
+      {
+        "width": 64,
+        "angle": 0,
+        "inverted": 0,
+        "minRatio": 1
+      },
+      {
+        "width": 64,
+        "angle": 30,
+        "inverted": 0,
+        "minRatio": 0.5632413303
+      },
+      {
+        "width": 64,
+        "angle": 60,
+        "inverted": 0,
+        "minRatio": 0.114386675
+      },
+      {
+        "width": 64,
+        "angle": 90,
+        "inverted": 6,
+        "minRatio": -0.2262937236
+      },
+      {
+        "width": 96,
+        "angle": 0,
+        "inverted": 0,
+        "minRatio": 1
+      },
+      {
+        "width": 96,
+        "angle": 30,
+        "inverted": 0,
+        "minRatio": 0.6849344213
+      },
+      {
+        "width": 96,
+        "angle": 60,
+        "inverted": 0,
+        "minRatio": 0.3224976882
+      },
+      {
+        "width": 96,
+        "angle": 90,
+        "inverted": 0,
+        "minRatio": 0.0098044309
+      }
+    ],
+    "limitations": [
+      "isolated arm; no body attachment, occlusion or hidden-area restoration",
+      "rigid control is simple split of same texture, not the legacy character rig",
+      "90 degrees rejected due to near-collapse despite no inversion at width 96",
+      "not canonical approval or full character motion"
+    ]
+  }
+}
