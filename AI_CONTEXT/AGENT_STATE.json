@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3a-leg-visual",
+  "currentStage": "3.1R3a-leg-visual2",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3a-leg-recovery-frontal-hip-knee-ankle-study",
-  "nextTask": "3.1R3a-leg-visual-three-quarter-flexion-foot-contact",
+  "lastCompletedTask": "3.1R3a-leg-visual1-bounded-threequarter-planted-knee-ik",
+  "nextTask": "3.1R3a-leg-visual2-layered-legs-and-weight-transfer-step",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-frontal-leg-chain-ci72-green-visual-knee-gate-open",
+  "checkpoint": "bear-threequarter-planted-flex-ci76-green-owner-visual-gate-open",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "0ef994ca0a3b561c2487bd0ca955490ba3c7d2ab",
+  "lastVerifiedCommit": "2250bc8fce5973af0032c9a08b16923fd4b6b80c",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
