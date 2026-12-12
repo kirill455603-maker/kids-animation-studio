@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "basePath": "connected-joint-study-v1.json",
+  "sourceSha256": "b80c6a71a2b7ab39184659d759b5570c5d420eee905c0cfc7afb6cdd76d46ab9",
+  "purpose": "replace isolated lateral knee bend with bounded frontal side-step study; not a sagittal-plane knee bend or approved walk cycle",
+  "joints": [
+    {
+      "id": "body",
+      "parentId": null,
+      "pivot": {
+        "x": 320,
+        "y": 480
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "hip",
+      "parentId": "body",
+      "pivot": {
+        "x": 271,
+        "y": 520
+      },
+      "limit": [
+        0,
+        20
+      ]
+    },
+    {
+      "id": "knee",
+      "parentId": "hip",
+      "pivot": {
+        "x": 260,
+        "y": 608
+      },
+      "limit": [
+        -20,
+        30
+      ]
+    },
+    {
+      "id": "ankle",
+      "parentId": "knee",
+      "pivot": {
+        "x": 241,
+        "y": 680
+      },
+      "limit": [
+        -10,
+        10
+      ]
+    }
+  ],
+  "weightProfile": {
+    "seamY": [
+      480,
+      515,
+      545,
+      560,
+      580,
+      620,
+      660,
+      700,
+      768
+    ],
+    "seamX": [
+      321,
+      320,
+      324,
+      322,
+      318,
+      315,
+      315,
+      320,
+      320
+    ],
+    "spanY": [
+      500,
+      535,
+      560,
+      600
+    ],
+    "spanX": [
+      56,
+      36,
+      16,
+      12
+    ],
+    "hipWidth": 80,
+    "kneeWidth": 56,
+    "ankleWidth": 24
+  },
+  "poses": [
+    {
+      "id": "side-step",
+      "angles": [
+        12,
+        -5,
+        -7
+      ],
+      "minRatio": 0.4092298019745436,
+      "maxRatio": 2.7243289004874787,
+      "acceptedGeometry": true
+    },
+    {
+      "id": "small-knee-flex",
+      "angles": [
+        8,
+        -12,
+        4
+      ],
+      "minRatio": 0.6067803132834136,
+      "maxRatio": 2.172615571035197,
+      "acceptedGeometry": true
+    },
+    {
+      "id": "rejected-stress",
+      "angles": [
+        18,
+        -10,
+        -8
+      ],
+      "minRatio": 0.11443340049530236,
+      "maxRatio": 3.555242282843265,
+      "acceptedGeometry": false
+    }
+  ],
+  "provisionalMinAreaRatio": 0.2,
+  "motion": {
+    "frames": 25,
+    "peak": [
+      12,
+      -5,
+      -7
+    ],
+    "minRatio": 0.4092298019745436,
+    "maxRatio": 2.7243289004874787,
+    "inverted": 0,
+    "outOfBounds": 0,
+    "shoeCoreVertices": 141,
+    "shoeMaxDistanceDrift": 2.2737367544323206e-13,
+    "staticCoreVertices": 2772,
+    "staticMaxDrift": 0.033694427352884304,
+    "maxShoeBottomLift": 7.06223434094295
+  },
+  "artwork": {
+    "renderer": "independent local Python/OpenCV raster experiment",
+    "neutralRgbaDifferentPixels": 0,
+    "comparisonSha256": "1e773d122cbb58515dc0b62c691c5960cea0a3f9136c3bbb6dddc2e368451435",
+    "gifSha256": "c0e2889ff322a976c0000e665ea45049ea2bf8d632eaa94edd69bcbe2af033a9"
+  },
+  "limitations": [
+    "only image-left leg; arms remain neutral in this isolated study",
+    "comparison changes motion amplitude as well as weighting and hierarchy",
+    "front-view lateral step is not a physiological forward/backward knee bend",
+    "no foot-ground contact, load transfer, perspective, or production renderer",
+    "stress pose rejected for excessive compression even with zero inversions",
+    "not integrated into wrist or walk clips; original artwork and previews external"
+  ]
+}
