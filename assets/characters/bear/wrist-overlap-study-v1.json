@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "baseRevision": "whole-master-v1-connected-joint-study",
+  "basePath": "connected-joint-study-v1.json",
+  "sourceSha256": "b80c6a71a2b7ab39184659d759b5570c5d420eee905c0cfc7afb6cdd76d46ab9",
+  "wrist": {
+    "pivot": {
+      "x": 165,
+      "y": 451
+    },
+    "parentId": "elbow",
+    "blendWidth": 40,
+    "exploratoryLimit": [
+      -15,
+      15
+    ],
+    "verifiedIsolatedAngles": [
+      -10,
+      15
+    ]
+  },
+  "affectedVertices": 128,
+  "coreTriangleCounts": {
+    "arm": 366,
+    "body": 5695
+  },
+  "poses": [
+    {
+      "name": "neutral",
+      "angles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "minRatio": 1,
+      "maxRatio": 1,
+      "inverted": 0,
+      "coreOverlapRasterPixels": 0
+    },
+    {
+      "name": "wrist-in",
+      "angles": [
+        0,
+        0,
+        0,
+        -10
+      ],
+      "minRatio": 0.31666908019923884,
+      "maxRatio": 1.2627684162471822,
+      "inverted": 0,
+      "coreOverlapRasterPixels": 0
+    },
+    {
+      "name": "wrist-out",
+      "angles": [
+        0,
+        0,
+        0,
+        15
+      ],
+      "minRatio": 0.6266873566400775,
+      "maxRatio": 1.785280574083387,
+      "inverted": 0,
+      "coreOverlapRasterPixels": 0
+    },
+    {
+      "name": "combined",
+      "angles": [
+        10,
+        30,
+        15,
+        10
+      ],
+      "minRatio": 0.6661605992924264,
+      "maxRatio": 2.8436208135612118,
+      "inverted": 0,
+      "coreOverlapRasterPixels": 0
+    },
+    {
+      "name": "stress-wrist",
+      "angles": [
+        0,
+        0,
+        0,
+        -15
+      ],
+      "minRatio": -0.12342216392742511,
+      "maxRatio": 1.3953466734154936,
+      "inverted": 1,
+      "coreOverlapRasterPixels": 0
+    },
+    {
+      "name": "stress-inward",
+      "angles": [
+        -10,
+        -20,
+        0,
+        0
+      ],
+      "minRatio": -0.3073187292914501,
+      "maxRatio": 1.224376082593193,
+      "inverted": 5,
+      "coreOverlapRasterPixels": 2514
+    }
+  ],
+  "motion": {
+    "frames": 25,
+    "peak": [
+      10,
+      30,
+      15,
+      10
+    ],
+    "minRatio": 0.6661605992924264,
+    "maxRatio": 2.8436208135612118,
+    "maxCoreOverlapRasterPixels": 0,
+    "inversions": 0
+  },
+  "artwork": {
+    "renderer": "independent Python/OpenCV raster experiment",
+    "neutralRgbaDifferentPixels": 0,
+    "gifSha256": "54e72c7ec3f60ee25e1962ba49b3d80c07b9ff5834502ecdb7def8c68e6dd0cb",
+    "comparisonSha256": "cdc3649647f69f47ddd3118c98411d9785b8480702b8d641c5f0d4a18dd5653f"
+  },
+  "limitations": [
+    "only one wrist, fingers not independently articulated",
+    "two region cores exclude transition triangles; no full self-intersection or depth",
+    "inward contact and hidden artwork remain unresolved",
+    "raster masks are approximate geometry, not alpha-aware overlap",
+    "no production render or approval"
+  ]
+}
