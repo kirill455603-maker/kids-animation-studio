@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.2a",
+  "currentStage": "3.2b",
   "activeTask": null,
-  "lastCompletedTask": "3.1d-b2b2c3-clothing-registration-and-pose-qa",
-  "nextTask": "3.2a-rig-keyframe-interpolation-and-frame-qa",
+  "lastCompletedTask": "3.2a-rig-keyframe-interpolation-and-frame-qa",
+  "nextTask": "3.2b-rig-passport-reusable-motion-library-combination-qa",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "24-part-v2-six-pose-qa-green-stress-rejected-visual-gate-open",
+  "checkpoint": "generic-rig-ci-green-25-real-frames-975-overlap-checks",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "4930a2683f5fb38d2c06e47380528bbd778969ab",
+  "lastVerifiedCommit": "dba77acc0dddc720606be3742aceabf3d56b8d42",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
