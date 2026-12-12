@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "layoutRevision": "independent-atlas-v2-draft",
+  "approved": false,
+  "fps": 12,
+  "clips": [
+    {
+      "id": "greeting-study",
+      "durationFrames": 25,
+      "tracks": [
+        {
+          "jointId": "upper_arm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 18
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "forearm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 24
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        },
+        {
+          "jointId": "hand_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 8
+            },
+            {
+              "frame": 24,
+              "angle": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explain-rise",
+      "durationFrames": 13,
+      "tracks": [
+        {
+          "jointId": "upper_arm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 18
+            }
+          ]
+        },
+        {
+          "jointId": "forearm_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 24
+            }
+          ]
+        },
+        {
+          "jointId": "hand_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression-rise",
+      "durationFrames": 13,
+      "tracks": [
+        {
+          "jointId": "brow_l",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": -8
+            }
+          ]
+        },
+        {
+          "jointId": "brow_r",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 8
+            }
+          ]
+        },
+        {
+          "jointId": "mouth",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 0
+            },
+            {
+              "frame": 12,
+              "angle": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attention-return",
+      "durationFrames": 13,
+      "tracks": [
+        {
+          "jointId": "head_shell",
+          "keys": [
+            {
+              "frame": 0,
+              "angle": 8
+            },
+            {
+              "frame": 12,
+              "angle": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parallel": [
+    {
+      "id": "explain-with-expression",
+      "clips": [
+        "explain-rise",
+        "expression-rise"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "id": "explain-then-attend",
+      "clips": [
+        "explain-with-expression",
+        "attention-return"
+      ],
+      "transitionSteps": 6,
+      "durationFrames": 31
+    }
+  ],
+  "evidence": {
+    "environment": "chat-node-22.16.0",
+    "sourceSha256": "c02b2b72727ec527e1798457f8db24bb3ad13bbd8057dcd2c2961d1c326bc986",
+    "layoutGitBlob": "99be8d7364cc2620dd40cabb91f16a3e1d7f931c",
+    "poseProfileGitBlob": "f3f69f124e3834d320287821f80c45d37c8219a5",
+    "rigGitBlob": "c3e3ed29b867ea418b32f6c316ecaeb7ed88eb4c",
+    "libraryGitBlob": "78f4921ff25162d90ce7dd8f5306793613f6d6f2",
+    "qaGitBlob": "312d8e9636c439aba18deae354c66063eadf68c1",
+    "ciRun": 48961734365,
+    "ciTests": 150,
+    "sequenceId": "explain-then-attend",
+    "checkedFrames": 31,
+    "checkedPairsPerFrame": 39,
+    "pairChecks": 1209,
+    "failedFrames": 0,
+    "neutralReturnExact": true,
+    "selectedFramePngSha256": {
+      "0": "78c5647bfa99149d986f606f5dd514e0d0eb49f693ea954ab1d3d129efe28c49",
+      "6": "ce51f0426af0b1dff3642d230af73590c1ba67d37fe2ab2dec8e7cb1a33a4cd1",
+      "12": "8e9b90286e9971cb74edab1c05c2bf9240f9a9008ba15c3b80ac37f8174be6b1",
+      "15": "f811995a2b3f25f706c0fe16acb46abd3ee3e1d2c1d6b4fecd2284af636e1838",
+      "18": "d34ccd639fe30c3ebb3d5d1cdc1f147dc78f7f77581685684db5a0aa0a7f49dc",
+      "24": "d78a6dda19e5c1be656fbe1158b6ae305caeea49e9be98ae8e8252d961425520",
+      "30": "78c5647bfa99149d986f606f5dd514e0d0eb49f693ea954ab1d3d129efe28c49"
+    }
+  },
+  "limitations": [
+    "Only the named sequence and previously verified greeting trajectory have real frame QA.",
+    "Projected overlap is not complete physical collision detection.",
+    "No walking, lip sync, multi-angle rig or final visual approval.",
+    "Actual PNGs remain external; CI tests are synthetic."
+  ]
+}
