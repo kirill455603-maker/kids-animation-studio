@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "baseCard": "threequarter-card-gesture-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "arms": [
+    {
+      "id": "near-arm",
+      "grip": [
+        216,
+        496
+      ],
+      "wristAngle": 5
+    },
+    {
+      "id": "far-arm",
+      "grip": [
+        440,
+        496
+      ],
+      "wristAngle": 0
+    }
+  ],
+  "prop": {
+    "id": "shape-card",
+    "file": "shape-card-v1.svg",
+    "size": [
+      104,
+      74
+    ],
+    "bindOrigin": [
+      278,
+      449
+    ],
+    "anchor": [
+      330,
+      496
+    ],
+    "grips": [
+      [
+        290,
+        496
+      ],
+      [
+        370,
+        496
+      ]
+    ],
+    "paintOrder": [
+      "waist-underlap",
+      "far-leg",
+      "near-leg",
+      "torso",
+      "shape-card",
+      "far-arm",
+      "near-arm"
+    ]
+  },
+  "motion": {
+    "frames": 25,
+    "peakFrame": 12,
+    "raise": 15,
+    "tilt": 2,
+    "minimumAllowedRatio": 0.2,
+    "nearMinRatio": 0.28424191081039984,
+    "nearMaxRatio": 1.2956119260483725,
+    "farMinRatio": 0.2977758394499127,
+    "farMaxRatio": 1.195211629493,
+    "maxGripError": 1.2710574864626038e-13,
+    "stress": {
+      "raise": 21,
+      "tilt": 0,
+      "nearMinRatio": 0.18532372502814287,
+      "farMinRatio": 0.16792702908134227
+    }
+  },
+  "rasterEvidence": {
+    "renderer": "independent Python/OpenCV replay with original SVG scaled, not CI",
+    "connectedFrames": 25,
+    "minimumNearOpaqueOverlap": 2290,
+    "minimumFarOpaqueOverlap": 2188,
+    "minimumVisibleOpaqueCardPixels": 2270,
+    "minimumWaistAlpha": 255,
+    "files": {
+      "two-hand-gesture.gif": "5be3e2b612c03a8be585c22c1b684a99d4a077ba7904e6d606ee9558d9a289b3",
+      "two-hand-poses.jpg": "e3e1c1e4d83142e11d4cebdd8887d3f50e6b22ee26c2cf36b2cbfd55171f3363"
+    }
+  },
+  "limitations": [
+    "pre-held card, fixed fingers and prescribed near wrist, far wrist not independently articulated",
+    "two projected anchors, no physical grasp or self-collision proof",
+    "far arm drawn entirely in foreground for this clip; not general depth switching",
+    "limited 15px lift, hidden garment reconstruction and sleeve seams remain",
+    "no production pixel replay or owner visual acceptance"
+  ]
+}
