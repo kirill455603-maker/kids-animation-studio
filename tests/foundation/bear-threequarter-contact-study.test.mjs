@@ -20,7 +20,7 @@ const vertices=ids.map(id=>{
   const h=smooth((y-leg.hip.y+p.hipWidth/2)/p.hipWidth)*gate,k=smooth((y-leg.knee.y+p.kneeWidth/2)/p.kneeWidth)*gate,a=smooth((y-leg.ankle.y-p.ankleOffset+p.ankleWidth/2)/p.ankleWidth)*gate,v=h+k+a,lo=Math.min(2,Math.floor(v)),joint=[0,1+3*i,2+3*i,3+3*i];
   weights[joint[lo]]+=frac*(1-(v-lo));weights[joint[lo+1]]+=frac*(v-lo);
  }
- const top=weights.map((weight,j)=>({jointId:names[j],weight,j})).sort((a,b)=>a.weight-b.weight||a.j-b.j).slice(-2).filter(w=>w.weight>0),sum=top.reduce((a,b)=>a+b.weight,0);
+ const top=weights.map((weight,j)=>({jointId:names[j],weight,j})).sort((a,b)=>Math.round(a.weight*1e12)-Math.round(b.weight*1e12)||a.j-b.j).slice(-2).filter(w=>w.weight>0),sum=top.reduce((a,b)=>a+b.weight,0);
  return {x,y,u:x/study.canvas.width,v:y/study.canvas.height,weights:top.map(({jointId,weight})=>({jointId,weight:weight/sum}))};
 });
 const mesh=compileMesh(rig,{vertices,triangles:raw.map(t=>t.map(id=>index.get(id)))});
@@ -32,8 +32,8 @@ function solve([dx,dy]){
  return {solutions,pose,min:Math.min(...ratios),max:Math.max(...ratios),issues:auditMeshPose(mesh,pose,bounds)};
 }
 test('threequarter bear: measured topology and neutral skinning',()=>{assert.equal(vertices.length,2777);assert.equal(mesh.triangles.length,5180);assert.equal(shoe.length,293);assert.equal(upper.length,1610);assert.deepEqual(solve([0,0]).pose,mesh.vertices.map(({x,y,u,v})=>({x,y,u,v})));});
-test('threequarter bear: solver matches measured knee flexion and rejects compression or inversion at deeper poses',()=>{for(const q of study.poses){const m=solve(q.shift);for(let i=0;i<2;i++)for(const [j,key] of ['hip','knee','ankle'].entries())assert(Math.abs(m.solutions[i].angles[key]-q.angles[i][j])<1e-8);assert(Math.abs(m.min-q.minRatio)<1e-8);assert(Math.abs(m.max-q.maxRatio)<1e-8);assert.equal(m.issues.filter(i=>i.code==='inverted-triangle').length,q.inverted);assert.equal(m.issues.length,q.inverted);assert.equal(m.min>=study.provisionalMinAreaRatio,q.shift[1]<=4);}});
-test('threequarter bear: 25-frame planted flexion holds both shoes, original bone lengths and upper body translation',()=>{let min=Infinity,max=0;for(let i=0;i<25;i++){const u=Math.min(i,24-i)/12,dy=4*smooth(u),m=solve([0,dy]);assert.deepEqual(m.issues,[]);assert(m.min>=study.provisionalMinAreaRatio);min=Math.min(min,m.min);max=Math.max(max,m.max);
+test('threequarter bear: solver matches measured knee flexion and rejects compression or inversion at deeper poses',()=>{for(const q of study.poses){const m=solve(q.shift);for(let i=0;i<2;i++)for(const [j,key] of ['hip','knee','ankle'].entries())assert(Math.abs(m.solutions[i].angles[key]-q.angles[i][j])<1e-8);assert(Math.abs(m.min-q.minRatio)<1e-8, 'shift '+q.shift+' min '+m.min+' expected '+q.minRatio);assert(Math.abs(m.max-q.maxRatio)<1e-8);assert.equal(m.issues.filter(i=>i.code==='inverted-triangle').length,q.inverted);assert.equal(m.issues.length,q.inverted);assert.equal(m.min>=study.provisionalMinAreaRatio,q.shift[1]<=study.motion.peakShift[1]);}});
+test('threequarter bear: 25-frame planted flexion holds both shoes, original bone lengths and upper body translation',()=>{let min=Infinity,max=0;for(let i=0;i<25;i++){const u=Math.min(i,24-i)/12,dy=study.motion.peakShift[1]*smooth(u),m=solve([0,dy]);assert.deepEqual(m.issues,[]);assert(m.min>=study.provisionalMinAreaRatio,'frame '+i+' min '+m.min);min=Math.min(min,m.min);max=Math.max(max,m.max);
  for(const j of shoe)assert(dist(m.pose[j],vertices[j])<1e-8);for(const j of upper)assert(dist(m.pose[j],{x:vertices[j].x,y:vertices[j].y+dy})<1e-8);
  for(const [j,l] of legs.entries()){const k=m.solutions[j].knee;assert(Math.abs(dist(k,{x:l.hip.x,y:l.hip.y+dy})-dist(l.knee,l.hip))<1e-8);assert(Math.abs(dist(k,l.ankle)-dist(l.knee,l.ankle))<1e-8);}
  }assert(Math.abs(min-study.motion.minRatio)<1e-8);assert(Math.abs(max-study.motion.maxRatio)<1e-8);});
