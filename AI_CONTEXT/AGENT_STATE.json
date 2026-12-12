@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3a-leg-visual2c3",
+  "currentStage": "3.1R3b2",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3a-leg-visual2c2-layered-counter-swing",
-  "nextTask": "3.1R3a-leg-visual2c3-support-transfer-and-owner-review",
+  "lastCompletedTask": "3.1R3a-leg-visual2c3-projected-support-transfer",
+  "nextTask": "3.1R3b2-arm-layer-hidden-body-underpaint-contact-gesture",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-synchronized-upper-stride-ci82-green-owner-visual-gate-open",
+  "checkpoint": "bear-support-transfer-ci83-green-walk-visual-review-pending",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "03ec081b9df644448ba1f74cea77ef10bb1b5cd4",
+  "lastVerifiedCommit": "e001536bae7975519151a58234c04736c3dd7f8b",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
