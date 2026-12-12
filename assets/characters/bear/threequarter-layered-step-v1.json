@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "basePath": "threequarter-contact-study-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "canvas": {
+    "width": 640,
+    "height": 768
+  },
+  "grid": {
+    "step": 8,
+    "columns": 81,
+    "firstRow": 60
+  },
+  "layers": [
+    {
+      "id": "near-leg",
+      "vertexCount": 520,
+      "triangleCount": 920,
+      "shoeCoreVertices": 131,
+      "rows": [
+        [
+          31,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          29,
+          43
+        ],
+        [
+          29,
+          42
+        ],
+        [
+          29,
+          42
+        ],
+        [
+          28,
+          41
+        ],
+        [
+          28,
+          41
+        ],
+        [
+          28,
+          41
+        ],
+        [
+          28,
+          40
+        ],
+        [
+          27,
+          39
+        ],
+        [
+          27,
+          39
+        ],
+        [
+          27,
+          38
+        ],
+        [
+          27,
+          38
+        ],
+        [
+          27,
+          38
+        ],
+        [
+          27,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          38
+        ],
+        [
+          26,
+          39
+        ],
+        [
+          26,
+          40
+        ],
+        [
+          25,
+          41
+        ],
+        [
+          25,
+          41
+        ],
+        [
+          25,
+          41
+        ],
+        [
+          26,
+          41
+        ],
+        [
+          28,
+          40
+        ],
+        [
+          32,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "far-leg",
+      "vertexCount": 517,
+      "triangleCount": 908,
+      "shoeCoreVertices": 118,
+      "rows": [
+        [
+          43,
+          50
+        ],
+        [
+          43,
+          50
+        ],
+        [
+          43,
+          50
+        ],
+        [
+          39,
+          50
+        ],
+        [
+          39,
+          50
+        ],
+        [
+          39,
+          50
+        ],
+        [
+          38,
+          50
+        ],
+        [
+          37,
+          50
+        ],
+        [
+          37,
+          50
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          37,
+          50
+        ],
+        [
+          37,
+          49
+        ],
+        [
+          36,
+          49
+        ],
+        [
+          36,
+          49
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          38,
+          50
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          36,
+          38,
+          39,
+          51
+        ],
+        [
+          36,
+          38,
+          39,
+          52
+        ],
+        [
+          39,
+          53
+        ],
+        [
+          39,
+          55
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          40,
+          56
+        ],
+        [
+          45,
+          55
+        ]
+      ]
+    }
+  ],
+  "paintOrder": [
+    "far-leg",
+    "near-leg",
+    "upper-body"
+  ],
+  "weightProfile": {
+    "anchorStartY": 510,
+    "anchorEndY": 570,
+    "kneeWidth": 80,
+    "ankleStartOffset": 18,
+    "ankleWidth": 26
+  },
+  "artSplit": {
+    "seamY": [
+      530,
+      540,
+      550,
+      560,
+      570,
+      580,
+      590,
+      600,
+      610,
+      620,
+      640,
+      660,
+      680,
+      700,
+      710,
+      720,
+      730,
+      740,
+      768
+    ],
+    "seamX": [
+      350,
+      340,
+      335,
+      329,
+      326,
+      323,
+      314,
+      307,
+      302,
+      300,
+      294,
+      294,
+      291,
+      300,
+      308,
+      316,
+      320,
+      322,
+      322
+    ],
+    "underpaint": "extrapolated neighboring denim, up to 35 px wide, y510–607; not observed hidden artwork",
+    "neutralRgbaChangedPixels": 6878,
+    "neutralRgbChangedPixels": 1079,
+    "maxRgbDelta": 1,
+    "maxAlphaDelta": 64,
+    "neutralLostAlphaSupportPixels": 0
+  },
+  "motion": {
+    "frames": 25,
+    "keys": [
+      [
+        0,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        [
+          2,
+          4
+        ],
+        [
+          8,
+          -6
+        ]
+      ],
+      [
+        12,
+        [
+          4,
+          5
+        ],
+        [
+          16,
+          -8
+        ]
+      ],
+      [
+        18,
+        [
+          8,
+          5
+        ],
+        [
+          22,
+          0
+        ]
+      ],
+      [
+        24,
+        [
+          8,
+          5
+        ],
+        [
+          22,
+          0
+        ]
+      ]
+    ],
+    "minAreaRatio": 0.2444785610600989,
+    "maxAreaRatio": 1.7360402445822356,
+    "provisionalMinimum": 0.2,
+    "maxShoeTargetError": 2.469746953206449e-13,
+    "peakNearKneeLocalAngle": 42.169622754781784,
+    "stance": "far foot anchored in projected coordinates",
+    "previewFrameCount": 13
+  },
+  "files": {
+    "near-leg.png": "0a89754f83b302329984411228e1ef6ef97579c0f84406522e25a4202e4b6bf1",
+    "far-leg.png": "96de7df26d396f4ff099d686fbb2f9424ae179b2462917cf26a6fadc176f47dd",
+    "upper-body.png": "4b3efb0f114f78d23f6cc078edc2a70b4c59d17f142a7e3d7711c1f804b5f672",
+    "comparison.jpg": "33fd171bc0774d7afe3e71e40a419ba6b5fd6c5b2441a40b2684e295f1aa3788",
+    "first-step.gif": "b9a86cb04d296a1ee7ddbf9344335181ceb2185898ac7e0a95d5cbce5b02542e"
+  },
+  "limitations": [
+    "one projected step, not a closed gait cycle or physical weight transfer",
+    "fixed shoe orientation; no heel/toe roll, arm swing or physical ground plane",
+    "hidden denim extrapolated, visible small crotch crease and neutral alpha changes",
+    "independent raster experiment; CI verifies geometry, not artwork",
+    "no proof of all self-intersections or canon approval"
+  ]
+}
