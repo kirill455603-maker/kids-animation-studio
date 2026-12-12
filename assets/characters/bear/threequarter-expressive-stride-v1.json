@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "basePath": "threequarter-layered-step-v1.json",
+  "previousGait": "threequarter-gait-contact-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "soleMarkers": [
+    {
+      "heel": [
+        218,
+        739
+      ],
+      "toe": [
+        313,
+        749
+      ]
+    },
+    {
+      "heel": [
+        319,
+        732
+      ],
+      "toe": [
+        439,
+        736
+      ]
+    }
+  ],
+  "weightProfile": {
+    "anchorEndY": 570,
+    "kneeWidth": 110
+  },
+  "nearMesh": {
+    "addedCellIndices": [
+      6039,
+      6198,
+      6437,
+      6597,
+      6677,
+      6757,
+      6837
+    ],
+    "cellIndexColumns": 80,
+    "vertexCount": 528,
+    "triangleCount": 934,
+    "shoeCoreVertices": 131
+  },
+  "motion": {
+    "frames": 33,
+    "rootXInterpolation": "linear",
+    "keys": [
+      [
+        0,
+        [
+          0,
+          3
+        ],
+        [
+          -12,
+          0
+        ],
+        0,
+        [
+          12,
+          0
+        ],
+        0
+      ],
+      [
+        4,
+        [
+          6,
+          4
+        ],
+        [
+          -12,
+          0
+        ],
+        4,
+        [
+          12,
+          0
+        ],
+        0
+      ],
+      [
+        8,
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          -6
+        ],
+        0,
+        [
+          12,
+          0
+        ],
+        0
+      ],
+      [
+        12,
+        [
+          18,
+          4
+        ],
+        [
+          36,
+          0
+        ],
+        -4,
+        [
+          12,
+          0
+        ],
+        0
+      ],
+      [
+        16,
+        [
+          24,
+          3
+        ],
+        [
+          36,
+          0
+        ],
+        0,
+        [
+          12,
+          0
+        ],
+        0
+      ],
+      [
+        20,
+        [
+          30,
+          4
+        ],
+        [
+          36,
+          0
+        ],
+        0,
+        [
+          12,
+          0
+        ],
+        4
+      ],
+      [
+        24,
+        [
+          36,
+          2
+        ],
+        [
+          36,
+          0
+        ],
+        0,
+        [
+          36,
+          -6
+        ],
+        0
+      ],
+      [
+        28,
+        [
+          42,
+          4
+        ],
+        [
+          36,
+          0
+        ],
+        0,
+        [
+          60,
+          0
+        ],
+        -4
+      ],
+      [
+        32,
+        [
+          48,
+          3
+        ],
+        [
+          36,
+          0
+        ],
+        0,
+        [
+          60,
+          0
+        ],
+        0
+      ]
+    ],
+    "minAreaRatio": 0.2545764897841919,
+    "maxAreaRatio": 1.9044701288553116,
+    "maxKneeAngle": 30.576133086497578,
+    "maxShoeTargetError": 2.5421149729252077e-13,
+    "provisionalMinimum": 0.2,
+    "cycleTranslation": [
+      48,
+      0
+    ],
+    "stanceIntervals": [
+      {
+        "leg": 1,
+        "start": 0,
+        "end": 16,
+        "offset": [
+          12,
+          0
+        ]
+      },
+      {
+        "leg": 0,
+        "start": 16,
+        "end": 32,
+        "offset": [
+          36,
+          0
+        ]
+      }
+    ],
+    "pivotIntervals": [
+      {
+        "leg": 0,
+        "start": 0,
+        "end": 4,
+        "mode": "toe",
+        "offset": [
+          -12,
+          0
+        ]
+      },
+      {
+        "leg": 0,
+        "start": 12,
+        "end": 16,
+        "mode": "heel",
+        "offset": [
+          36,
+          0
+        ]
+      },
+      {
+        "leg": 1,
+        "start": 16,
+        "end": 20,
+        "mode": "toe",
+        "offset": [
+          12,
+          0
+        ]
+      },
+      {
+        "leg": 1,
+        "start": 28,
+        "end": 32,
+        "mode": "heel",
+        "offset": [
+          60,
+          0
+        ]
+      }
+    ],
+    "stressCycleTranslation": 64
+  },
+  "artwork": {
+    "renderer": "independent Python/OpenCV raster experiment, not CI",
+    "correction": "Remove misassigned far-leg alpha below crotch at 600<=y<690 and x<313, plus detached component; restore missing original source pixels to near leg. 270 nonzero far pixels removed from wrong layer; 7 near mesh cells added.",
+    "rasterFrames": 17,
+    "connectedSilhouetteFrames": 17,
+    "files": {
+      "stride-preview.gif": "771d270d0024ab56356f0a9015559c4e11b0796e4a098c171eb0563765acbce8",
+      "stride-world.gif": "5ba8e2009b3fb40ca04f200d86d3a9bc2d4125ee9cc5b2d46a8221f578eba214",
+      "contact-poses.jpg": "038eae68292b49853b28fc0a253b7fa8720f4b2169a71012a1c697c7692fd2f7",
+      "near-leg.png": "cbcbfdfda8921853b01a6bca4669a07c61fc07021a6c5e87f957d9f6c6cefce8",
+      "far-leg.png": "27466b7556cef08799347786db99954fbdba6b01379398b9d60ce3ccf1995710",
+      "upper-body.png": "4b3efb0f114f78d23f6cc078edc2a70b4c59d17f142a7e3d7711c1f804b5f672"
+    }
+  },
+  "limitations": [
+    "projected stride, no physical weight-transfer proof, static arms",
+    "approximate hidden denim and small crotch crease remain",
+    "no global self-intersection or pixel replay in CI",
+    "64px candidate unreachable",
+    "draft not owner-approved"
+  ]
+}
