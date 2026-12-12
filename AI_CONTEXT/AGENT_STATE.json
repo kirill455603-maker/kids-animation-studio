@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.1R3a-leg-visual2b",
+  "currentStage": "3.1R3a-leg-visual2c",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3a-leg-visual2a-layered-projected-step",
-  "nextTask": "3.1R3a-leg-visual2b-alpha-seam-heel-toe-opposite-contact",
+  "lastCompletedTask": "3.1R3a-leg-visual2b1-projected-sole-contact-cycle",
+  "nextTask": "3.1R3a-leg-visual2c-expressive-stride-weight-transfer-visual-gate",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-layered-step-ci77-green-one-step-not-walk-cycle",
+  "checkpoint": "bear-two-short-steps-ci80-green-geometric-cycle-not-accepted-walk",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "4ab4ecc6c5188c0bd62c4646d8066baccc331e0e",
+  "lastVerifiedCommit": "947f7992aad463587dbcbc3bf5d293826e9f8b8e",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
