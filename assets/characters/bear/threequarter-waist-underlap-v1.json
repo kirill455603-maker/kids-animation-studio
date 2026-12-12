@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "basePath": "threequarter-support-transfer-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "defect": "horizontal light seam at bind y=510 caused by separately bilinear-sampled abutting alpha masks composited with source-over at fractional pelvis shifts",
+  "canvas": {
+    "width": 640,
+    "height": 768
+  },
+  "layer": {
+    "id": "waist-underlap",
+    "file": "waist-collar-v1.webp",
+    "format": "lossless-webp-rgba",
+    "sha256": "790a1f9461a0998e6ba830f39c4940a46a9e67eda07eea14dcf0f07e9c6cea65",
+    "bytes": 4344,
+    "crop": {
+      "x": 237,
+      "y": 501,
+      "width": 160,
+      "height": 19
+    },
+    "anchor": "pelvis-root-translation-only",
+    "opacity": 1,
+    "paintOrder": [
+      "waist-underlap",
+      "far-leg",
+      "near-leg",
+      "far-arm",
+      "torso",
+      "near-arm"
+    ],
+    "source": "bind source-over far leg, near leg, torso; feather vertically y500..520 and inset from existing silhouette, no repaint of animated frames",
+    "nonzeroAlphaPixels": 3001,
+    "grid": {
+      "step": 8,
+      "columns": 81,
+      "cellColumns": 80,
+      "rowStart": 62,
+      "rowEndInclusive": 65,
+      "colStart": 29,
+      "colEndInclusive": 49,
+      "vertices": 110,
+      "triangles": 168
+    }
+  },
+  "rasterEvidence": {
+    "renderer": "independent Python/OpenCV replay, not CI",
+    "frames": 33,
+    "roi": {
+      "rootRelativeX": [
+        244,
+        390
+      ],
+      "rootRelativeY": [
+        507,
+        514
+      ],
+      "inset": 4,
+      "alphaThreshold": 240
+    },
+    "sampleColumns": [
+      "beforeLowAlphaCount",
+      "beforeMinAlpha",
+      "afterMinAlpha"
+    ],
+    "samples": [
+      [
+        0,
+        252,
+        255
+      ],
+      [
+        90,
+        220,
+        255
+      ],
+      [
+        126,
+        191,
+        254
+      ],
+      [
+        129,
+        220,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        136,
+        194,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        191,
+        254
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        191,
+        254
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        191,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        212,
+        255
+      ],
+      [
+        147,
+        187,
+        254
+      ],
+      [
+        113,
+        214,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        113,
+        214,
+        255
+      ],
+      [
+        147,
+        187,
+        254
+      ],
+      [
+        147,
+        214,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        194,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        147,
+        196,
+        254
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        146,
+        197,
+        254
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        136,
+        194,
+        255
+      ],
+      [
+        0,
+        245,
+        255
+      ],
+      [
+        127,
+        215,
+        255
+      ],
+      [
+        126,
+        191,
+        254
+      ],
+      [
+        90,
+        220,
+        255
+      ],
+      [
+        0,
+        252,
+        255
+      ]
+    ],
+    "underlayMinAlphaByFrame": [
+      252,
+      252,
+      252,
+      245,
+      252,
+      239,
+      252,
+      252,
+      252,
+      252,
+      252,
+      239,
+      252,
+      245,
+      252,
+      252,
+      252,
+      252,
+      252,
+      245,
+      252,
+      239,
+      252,
+      252,
+      252,
+      252,
+      252,
+      239,
+      252,
+      245,
+      252,
+      252,
+      252
+    ],
+    "maximumSourceOverRoundingDifference": 1,
+    "beforeLowAlphaTotal": 2655,
+    "afterLowAlphaTotal": 0,
+    "beforeAffectedFrames": 20,
+    "afterAffectedFrames": 0,
+    "worstBeforeAlpha": 187,
+    "worstAfterAlpha": 254,
+    "connectedFrames": 33,
+    "changedOutsideUnderlay": 0,
+    "alphaDecreases": 0,
+    "files": {
+      "waist-underlap.png": "707055b36be4ddf4be0102cd2f472fa0bbc5195e973fb601f863295188fd1548",
+      "walk-fixed.gif": "1c4380f6d74665d9253e61c5b34c2e6df20689753792a0900462b8e4f3922719",
+      "walk-fixed-world.gif": "6d90c35203518ce719f16aae9afb5a9d22938502c8fd1f107f5fd4aa842a81ab",
+      "waist-comparison.jpg": "969a611214cdad41677f97f828ae9ac3ea5bd3146a30d4f31d75e312e081fd36"
+    }
+  },
+  "limitations": [
+    "bounded to current 3/4 gait and waist seam; no full body pixel CI replay",
+    "original large textures external; cropped lossless underlap in repository",
+    "remaining sleeve and crotch artistic folds; owner visual approval pending"
+  ]
+}
