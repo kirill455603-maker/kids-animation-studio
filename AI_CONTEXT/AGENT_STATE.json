@@ -3,11 +3,11 @@
   "studioMode": "development",
   "currentStage": "3.1R3b2",
   "activeTask": null,
-  "lastCompletedTask": "3.1R3a-leg-visual2c3-projected-support-transfer",
+  "lastCompletedTask": "3.1R3a-waist-seam-repair-root-anchored-underlap",
   "nextTask": "3.1R3b2-arm-layer-hidden-body-underpaint-contact-gesture",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "bear-support-transfer-ci83-green-walk-visual-review-pending",
+  "checkpoint": "bear-waist-alpha-seam-fixed-ci84-green-owner-review-pending",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -20,7 +20,7 @@
     "other-character-art-rollout-until-bear-visual-gate",
     "walk-cycle-until-leg-visual-gate"
   ],
-  "lastVerifiedCommit": "e001536bae7975519151a58234c04736c3dd7f8b",
+  "lastVerifiedCommit": "6f0d9431b211b1abdd5f7c4e508ff688fd0d01d6",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
