@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "layoutRevision": "independent-atlas-v2-draft",
+  "approved": false,
+  "fps": 12,
+  "clip": {
+    "id": "greeting-study",
+    "durationFrames": 25,
+    "tracks": [
+      {
+        "jointId": "upper_arm_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 18
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "forearm_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 24
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "hand_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 8
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "environment": "chat-node-22.16.0",
+    "sourceSha256": "c02b2b72727ec527e1798457f8db24bb3ad13bbd8057dcd2c2961d1c326bc986",
+    "rigGitBlob": "c3e3ed29b867ea418b32f6c316ecaeb7ed88eb4c",
+    "layoutGitBlob": "99be8d7364cc2620dd40cabb91f16a3e1d7f931c",
+    "qaGitBlob": "312d8e9636c439aba18deae354c66063eadf68c1",
+    "ciRun": 48961164148,
+    "ciTests": 144,
+    "checkedFrames": 25,
+    "checkedPairsPerFrame": 39,
+    "pairChecks": 975,
+    "failedFrames": 0,
+    "neutralReturnExact": true,
+    "selectedFramePngSha256": {
+      "0": "78c5647bfa99149d986f606f5dd514e0d0eb49f693ea954ab1d3d129efe28c49",
+      "6": "d892c573ddc63602c64c3dfa5549078ed4c2426ece246451f270f24b230b6582",
+      "12": "2e0b58177061bc2623f0f1aa7c2ef8028feed79a4ce2bdac97fc6fbeb28753d3",
+      "18": "d892c573ddc63602c64c3dfa5549078ed4c2426ece246451f270f24b230b6582",
+      "24": "78c5647bfa99149d986f606f5dd514e0d0eb49f693ea954ab1d3d129efe28c49"
+    }
+  },
+  "limitations": [
+    "Only one 25-frame rotation-only motion was evaluated.",
+    "39 selected projected overlap rules; no complete physical collision model.",
+    "Real artwork and GIF are external chat artifacts, not CI inputs.",
+    "Elbow segmentation and visual acceptance remain open."
+  ]
+}
