@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "revision": "whole-master-v1-draft",
+  "approved": false,
+  "source": {
+    "width": 1024,
+    "height": 1536,
+    "format": "RGBA8 PNG",
+    "sha256": "b80c6a71a2b7ab39184659d759b5570c5d420eee905c0cfc7afb6cdd76d46ab9",
+    "storage": "external-chat",
+    "provenance": "original AI-generated draft"
+  },
+  "silhouette": {
+    "threshold": 16,
+    "connectivity": 8,
+    "componentCount": 1,
+    "pixels": 724183,
+    "boundsInclusive": {
+      "left": 112,
+      "top": 21,
+      "right": 912,
+      "bottom": 1515
+    },
+    "maximumAlpha": 254
+  },
+  "preview": {
+    "path": "master-preview-v1.webp",
+    "width": 120,
+    "height": 180,
+    "sha256": "ea9ceec1d09d0604e8074871e7f274459142ccecf2f18fa8645879e3b9bb3cc8",
+    "background": "light",
+    "isTexture": false
+  },
+  "gates": {
+    "ownerVisualApproval": false,
+    "meshVerified": false,
+    "motionVerified": false,
+    "fullSourcePersisted": false,
+    "rightsVerified": false
+  }
+}

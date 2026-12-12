@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.4b",
+  "currentStage": "3.1R2",
   "activeTask": null,
-  "lastCompletedTask": "3.4a2-fox-draft-real-atlas-registration-and-pose-qa",
-  "nextTask": "3.4b-adult-character-draft",
+  "lastCompletedTask": "3.1R1-bear-whole-character-draft",
+  "nextTask": "3.1R2-continuous-arm-mesh-deformation-study",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "fox-real-art-external-bundle-ci64-green-visual-and-storage-open",
+  "checkpoint": "bear-master-draft-generated-and-preview-stored-no-canon",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -15,7 +15,9 @@
     "render-approval-and-runtime-validation",
     "stage-2-visual-render-gate",
     "character-canon-visual-acceptance",
-    "binary-art-transfer-to-repository"
+    "binary-art-transfer-to-repository",
+    "3.4b-adult-character-draft-until-bear-visual-gate",
+    "other-character-art-rollout-until-bear-visual-gate"
   ],
   "lastVerifiedCommit": "5af954b25b2efe03158f96d992da8ef5845db2ef",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",

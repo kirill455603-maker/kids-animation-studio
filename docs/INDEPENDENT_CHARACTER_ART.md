@@ -1,5 +1,7 @@
 # Independent character artwork — b2b2c
 
+**Historical technical studies:** the owner rejected the visual result of the three rigid-cutout characters. Do not extend this approach to the adult or promote these drafts. Current priority is the coherent whole-character source and deformable mesh study in `docs/CHARACTER_MESH_RECOVERY.md`. Preserve all prior fixtures and test evidence.
+
 Stop treating visible crops of a finished illustration as complete anatomical assets. The next candidate is an independently authored cutout atlas; existing SVG and 18-layer raster studies remain regression fixtures.
 
 - Neutral front view: friendly anthropomorphic brown bear, mint-green T-shirt, blue trousers, dark shoes, soft premium 2.5D lighting, consistent light from upper left.
