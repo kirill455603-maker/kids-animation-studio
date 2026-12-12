@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "approved": false,
+  "baseStride": "threequarter-expressive-stride-v1.json",
+  "baseUpper": "threequarter-upper-stride-v1.json",
+  "sourceSha256": "e24d6b9a2a7907c6e00a9ae849782c25b37aa597a28bf04bf86fda363f61a753",
+  "motion": {
+    "frames": 33,
+    "cycleTranslation": [
+      48,
+      0
+    ],
+    "pelvisPivotX": 320,
+    "rootXAmplitude": 6,
+    "torsoAmplitude": 2.4,
+    "verticalExtra": 0,
+    "phase": "root.x = base.x + 6*sin(2*pi*frame/32); torso = 2.4*sin(2*pi*frame/32); sole targets unchanged",
+    "provisionalMinimum": 0.2,
+    "minLegAreaRatio": 0.21873363072923596,
+    "maxLegAreaRatio": 1.8391206566046503,
+    "minUpperAreaRatio": 0.8336302636793093,
+    "maxUpperAreaRatio": 1.1577757768847603,
+    "maxKneeAngle": 30.35420315596781,
+    "maxShoeTargetError": 2.5421149729252077e-13,
+    "stress": {
+      "rootXAmplitude": 10,
+      "minLegAreaRatio": 0.1969279110756607,
+      "belowThresholdTriangles": 1
+    },
+    "midstance": [
+      {
+        "frame": 8,
+        "leg": 1,
+        "soleMidpointX": 391,
+        "basePelvisX": 332,
+        "pelvisX": 338,
+        "baseDistance": 59,
+        "distance": 53
+      },
+      {
+        "frame": 24,
+        "leg": 0,
+        "soleMidpointX": 301.5,
+        "basePelvisX": 356,
+        "pelvisX": 350,
+        "baseDistance": 54.5,
+        "distance": 48.5
+      }
+    ]
+  },
+  "artwork": {
+    "renderer": "independent Python/OpenCV raster experiment, not CI",
+    "rasterFrames": 17,
+    "connectedSilhouetteFrames": 17,
+    "textureChanges": false,
+    "files": {
+      "support-walk.gif": "342f97838951a7205a746fb37ab6fbb8b48098166c13f315096f705fa9a6a498",
+      "support-world.gif": "7ff84d4c62651b15616b93e546399c61481644669f7f810ad273426eaeb27a87",
+      "support-poses.jpg": "5a85f8d1f22fc2b2d91648accfb6ce5e9f284ac6ce24a2f52404c292c43ebcc0"
+    }
+  },
+  "limitations": [
+    "projected pelvis-to-sole midpoint proxy, not center of mass or physical balance",
+    "same artwork; sleeve and crotch seams remain",
+    "no global self-intersection audit or production renderer",
+    "owner visual acceptance pending"
+  ]
+}
