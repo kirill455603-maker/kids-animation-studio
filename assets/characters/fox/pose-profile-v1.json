@@ -1,0 +1,635 @@
+{
+  "schemaVersion": 1,
+  "characterId": "fox",
+  "approved": false,
+  "sourceSha256": "0893892c7a06521fc4d00ec091b6ac88b72589c4d090e8b65c1a41bb57528551",
+  "layoutRevision": "independent-atlas-v1-draft",
+  "fps": 12,
+  "limits": {
+    "ear_l": [
+      -6,
+      6
+    ],
+    "ear_r": [
+      -6,
+      6
+    ],
+    "tail": [
+      -12,
+      12
+    ],
+    "upper_arm_l": [
+      -8,
+      20
+    ],
+    "forearm_l": [
+      -20,
+      24
+    ],
+    "hand_l": [
+      -15,
+      15
+    ]
+  },
+  "rules": [
+    {
+      "a": "tail",
+      "b": "pelvis",
+      "neutralPixels": 2045,
+      "minPixels": 409,
+      "maxIncrease": 4090
+    },
+    {
+      "a": "shin_l",
+      "b": "thigh_l",
+      "neutralPixels": 857,
+      "minPixels": 171,
+      "maxIncrease": 1714
+    },
+    {
+      "a": "shin_r",
+      "b": "thigh_r",
+      "neutralPixels": 888,
+      "minPixels": 177,
+      "maxIncrease": 1776
+    },
+    {
+      "a": "thigh_l",
+      "b": "pelvis",
+      "neutralPixels": 3693,
+      "minPixels": 738,
+      "maxIncrease": 7386
+    },
+    {
+      "a": "thigh_r",
+      "b": "pelvis",
+      "neutralPixels": 3818,
+      "minPixels": 763,
+      "maxIncrease": 7636
+    },
+    {
+      "a": "shoe_l",
+      "b": "shin_l",
+      "neutralPixels": 743,
+      "minPixels": 148,
+      "maxIncrease": 1486
+    },
+    {
+      "a": "shoe_r",
+      "b": "shin_r",
+      "neutralPixels": 657,
+      "minPixels": 131,
+      "maxIncrease": 1314
+    },
+    {
+      "a": "hand_l",
+      "b": "forearm_l",
+      "neutralPixels": 353,
+      "minPixels": 70,
+      "maxIncrease": 706
+    },
+    {
+      "a": "hand_r",
+      "b": "forearm_r",
+      "neutralPixels": 306,
+      "minPixels": 61,
+      "maxIncrease": 612
+    },
+    {
+      "a": "forearm_l",
+      "b": "upper_arm_l",
+      "neutralPixels": 585,
+      "minPixels": 117,
+      "maxIncrease": 1170
+    },
+    {
+      "a": "forearm_r",
+      "b": "upper_arm_r",
+      "neutralPixels": 743,
+      "minPixels": 148,
+      "maxIncrease": 1486
+    },
+    {
+      "a": "upper_arm_l",
+      "b": "torso",
+      "neutralPixels": 1303,
+      "minPixels": 260,
+      "maxIncrease": 2606
+    },
+    {
+      "a": "upper_arm_r",
+      "b": "torso",
+      "neutralPixels": 1358,
+      "minPixels": 271,
+      "maxIncrease": 2716
+    },
+    {
+      "a": "torso",
+      "b": "pelvis",
+      "neutralPixels": 4358,
+      "minPixels": 871,
+      "maxIncrease": 8716
+    },
+    {
+      "a": "ear_l",
+      "b": "head_shell",
+      "neutralPixels": 874,
+      "minPixels": 174,
+      "maxIncrease": 1748
+    },
+    {
+      "a": "ear_r",
+      "b": "head_shell",
+      "neutralPixels": 1364,
+      "minPixels": 272,
+      "maxIncrease": 2728
+    },
+    {
+      "a": "head_shell",
+      "b": "torso",
+      "neutralPixels": 2009,
+      "minPixels": 401,
+      "maxIncrease": 4018
+    },
+    {
+      "a": "eye_l",
+      "b": "head_shell",
+      "neutralPixels": 2515,
+      "minPixels": 503,
+      "maxIncrease": 5030
+    },
+    {
+      "a": "eye_r",
+      "b": "head_shell",
+      "neutralPixels": 2574,
+      "minPixels": 514,
+      "maxIncrease": 5148
+    },
+    {
+      "a": "brow_l",
+      "b": "head_shell",
+      "neutralPixels": 784,
+      "minPixels": 156,
+      "maxIncrease": 1568
+    },
+    {
+      "a": "brow_r",
+      "b": "head_shell",
+      "neutralPixels": 822,
+      "minPixels": 164,
+      "maxIncrease": 1644
+    },
+    {
+      "a": "muzzle",
+      "b": "head_shell",
+      "neutralPixels": 6208,
+      "minPixels": 1241,
+      "maxIncrease": 12416
+    },
+    {
+      "a": "nose",
+      "b": "muzzle",
+      "neutralPixels": 748,
+      "minPixels": 149,
+      "maxIncrease": 1496
+    },
+    {
+      "a": "mouth",
+      "b": "muzzle",
+      "neutralPixels": 388,
+      "minPixels": 77,
+      "maxIncrease": 776
+    },
+    {
+      "a": "hand_l",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "pelvis",
+      "neutralPixels": 1,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_r",
+      "b": "pelvis",
+      "neutralPixels": 11,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_l",
+      "b": "torso",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "forearm_r",
+      "b": "torso",
+      "neutralPixels": 11,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "hand_l",
+      "b": "hand_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "thigh_l",
+      "b": "thigh_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shin_l",
+      "b": "shin_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "shoe_l",
+      "b": "shoe_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "ear_l",
+      "b": "ear_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "eye_l",
+      "b": "eye_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "brow_l",
+      "b": "brow_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "tail",
+      "b": "hand_l",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "tail",
+      "b": "hand_r",
+      "neutralPixels": 1820,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "tail",
+      "b": "head_shell",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "tail",
+      "b": "shoe_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    },
+    {
+      "a": "tail",
+      "b": "shin_r",
+      "neutralPixels": 0,
+      "minPixels": 0,
+      "maxIncrease": 32
+    }
+  ],
+  "clip": {
+    "id": "fox-idea-gesture-study",
+    "durationFrames": 25,
+    "tracks": [
+      {
+        "jointId": "ear_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": -4
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "ear_r",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 4
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "tail",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 8
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "upper_arm_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 8
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "forearm_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": 12
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      },
+      {
+        "jointId": "hand_l",
+        "keys": [
+          {
+            "frame": 0,
+            "angle": 0
+          },
+          {
+            "frame": 12,
+            "angle": -4
+          },
+          {
+            "frame": 24,
+            "angle": 0
+          }
+        ]
+      }
+    ]
+  },
+  "support": [
+    {
+      "id": "tail",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "shin_l",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "shin_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "thigh_l",
+      "childAlpha": 254,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "thigh_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "shoe_l",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "shoe_r",
+      "childAlpha": 253,
+      "parentAlpha": 254,
+      "supported": true
+    },
+    {
+      "id": "pelvis",
+      "childAlpha": 253,
+      "parentAlpha": null,
+      "supported": true
+    },
+    {
+      "id": "hand_l",
+      "childAlpha": 252,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "hand_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "forearm_l",
+      "childAlpha": 253,
+      "parentAlpha": 251,
+      "supported": true
+    },
+    {
+      "id": "forearm_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "upper_arm_l",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "upper_arm_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "torso",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "ear_l",
+      "childAlpha": 253,
+      "parentAlpha": 251,
+      "supported": true
+    },
+    {
+      "id": "ear_r",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "head_shell",
+      "childAlpha": 253,
+      "parentAlpha": 252,
+      "supported": true
+    },
+    {
+      "id": "eye_l",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "eye_r",
+      "childAlpha": 252,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "brow_l",
+      "childAlpha": 251,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "brow_r",
+      "childAlpha": 252,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "muzzle",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "nose",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    },
+    {
+      "id": "mouth",
+      "childAlpha": 253,
+      "parentAlpha": 253,
+      "supported": true
+    }
+  ],
+  "minimumAlpha": 251,
+  "minimumNeutralJointOverlap": 306,
+  "audit": {
+    "passed": true,
+    "checkedFrames": 25,
+    "failures": []
+  },
+  "pairChecks": 1050,
+  "neutralReturnExact": true,
+  "framePngSha256": [
+    "781050896656437ec9eccf972c43fb81d97b016553d9a307d0ce2ea370cda03b",
+    "1f9995f742e99dbdfc65c271bc8d794de56f7973fee6a73809089fc947c42ce0",
+    "41ce40e97893547af7bc9ccb21350f407af06f5a120bbbe1b6816abfc64cd037",
+    "3838deb610a42ce656ba105685ae7bda80fc21caca32d89d5ab4a8af8ca7aa83",
+    "889dfb13b14e3e63075a97e7b70595ea81c0da19cde9c2c002175ad4fc65aa32",
+    "7423ad4ab624d77754083b6756dec69b813d0dbe5ecdd45abde688640cd317b5",
+    "2d35109a62bda32f96035ce35a6d2d66ec00424ad06ad1e9cebdf1804a67dbc6",
+    "26cdd63229f88c4261f420dea96e08238232a65a74409bd2d42c818cebc0b464",
+    "6386270acb5d8795e758f2dfd9a910acc801e381aed4d23fb7073151d045b5d5",
+    "22665c3a47455955b403ce4ad0fd499c72a9b29a24207b604992bb58bb3f9dc7",
+    "c18570b925b7968c8d81f53216262eb944a725e352567c85fb66d3a2641f4832",
+    "b9a3e15a411279eb9f9b56ebd7b4fcc2bacce27dc899a3e130ca348890bfaca7",
+    "e31989121215bb7f734e4200b5b59598f8f90eb141205bf86892801bf7dc2087",
+    "b9a3e15a411279eb9f9b56ebd7b4fcc2bacce27dc899a3e130ca348890bfaca7",
+    "c18570b925b7968c8d81f53216262eb944a725e352567c85fb66d3a2641f4832",
+    "22665c3a47455955b403ce4ad0fd499c72a9b29a24207b604992bb58bb3f9dc7",
+    "6386270acb5d8795e758f2dfd9a910acc801e381aed4d23fb7073151d045b5d5",
+    "26cdd63229f88c4261f420dea96e08238232a65a74409bd2d42c818cebc0b464",
+    "2d35109a62bda32f96035ce35a6d2d66ec00424ad06ad1e9cebdf1804a67dbc6",
+    "7423ad4ab624d77754083b6756dec69b813d0dbe5ecdd45abde688640cd317b5",
+    "889dfb13b14e3e63075a97e7b70595ea81c0da19cde9c2c002175ad4fc65aa32",
+    "3838deb610a42ce656ba105685ae7bda80fc21caca32d89d5ab4a8af8ca7aa83",
+    "41ce40e97893547af7bc9ccb21350f407af06f5a120bbbe1b6816abfc64cd037",
+    "1f9995f742e99dbdfc65c271bc8d794de56f7973fee6a73809089fc947c42ce0",
+    "781050896656437ec9eccf972c43fb81d97b016553d9a307d0ce2ea370cda03b"
+  ],
+  "moduleHashes": {
+    "rgba-png.mjs": "672a3e8f17e71b7ff811c0cc2b833a9be73cf2d0",
+    "independent-atlas.mjs": "b9f64743f8de618445daf10fdd95964fe49e2b9d",
+    "independent-atlas-registration.mjs": "d33a8bc5eb62e9e8f911aadf79c1e9219704f690",
+    "raster-pose-compose.mjs": "6bbcfed12a30fb0fa7ab199a637317629a10354f",
+    "independent-pose-qa.mjs": "312d8e9636c439aba18deae354c66063eadf68c1",
+    "rig-motion.ts": "c3e3ed29b867ea418b32f6c316ecaeb7ed88eb4c"
+  },
+  "runtime": "v22.16.0"
+}

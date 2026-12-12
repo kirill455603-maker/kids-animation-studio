@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "characterId": "fox",
+  "revision": "independent-atlas-v1-draft",
+  "approved": false,
+  "sourceSha256": "0893892c7a06521fc4d00ec091b6ac88b72589c4d090e8b65c1a41bb57528551",
+  "atlas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "canvas": {
+    "width": 480,
+    "height": 640
+  },
+  "assetStorage": "external-chat-bundle",
+  "layers": [
+    {
+      "id": "tail",
+      "parentId": "pelvis",
+      "x": 278,
+      "y": 324,
+      "width": 169,
+      "pivot": {
+        "x": 310,
+        "y": 459
+      },
+      "atlasRect": {
+        "x": 1015,
+        "y": 1003,
+        "width": 229,
+        "height": 234
+      },
+      "externalPngSha256": "23aadf884f8b992d776d5b9fcb2188406ca1f5402c773df9f940381cacd13814"
+    },
+    {
+      "id": "shin_l",
+      "parentId": "thigh_l",
+      "x": 171,
+      "y": 508,
+      "width": 52,
+      "pivot": {
+        "x": 198,
+        "y": 522
+      },
+      "atlasRect": {
+        "x": 1064,
+        "y": 512,
+        "width": 126,
+        "height": 219
+      },
+      "externalPngSha256": "64986393c311aa1d3ada189eb9d68d4087383eea4e58e8d09cd0ce806d1a8e8b"
+    },
+    {
+      "id": "shin_r",
+      "parentId": "thigh_r",
+      "x": 257,
+      "y": 508,
+      "width": 52,
+      "pivot": {
+        "x": 283,
+        "y": 522
+      },
+      "atlasRect": {
+        "x": 60,
+        "y": 760,
+        "width": 127,
+        "height": 213
+      },
+      "externalPngSha256": "d868f7cba32b547582373420cc48cb5cbdeb8ae1b5b383994b89679edd8637df"
+    },
+    {
+      "id": "thigh_l",
+      "parentId": "pelvis",
+      "x": 157,
+      "y": 435,
+      "width": 81,
+      "pivot": {
+        "x": 203,
+        "y": 461
+      },
+      "atlasRect": {
+        "x": 533,
+        "y": 516,
+        "width": 173,
+        "height": 218
+      },
+      "externalPngSha256": "45e29215d186f53647cb403e5ffae94900b5d885fa879594df9c792a0bb707ba"
+    },
+    {
+      "id": "thigh_r",
+      "parentId": "pelvis",
+      "x": 242,
+      "y": 435,
+      "width": 81,
+      "pivot": {
+        "x": 277,
+        "y": 461
+      },
+      "atlasRect": {
+        "x": 777,
+        "y": 516,
+        "width": 174,
+        "height": 217
+      },
+      "externalPngSha256": "647b9156e7e487d5f6f2e797b0bb242eda9f4fe868f29242c38da8399db79d3c"
+    },
+    {
+      "id": "shoe_l",
+      "parentId": "shin_l",
+      "x": 150,
+      "y": 570,
+      "width": 82,
+      "pivot": {
+        "x": 199,
+        "y": 585
+      },
+      "atlasRect": {
+        "x": 274,
+        "y": 813,
+        "width": 207,
+        "height": 148
+      },
+      "externalPngSha256": "bb16a0fc814992de6ffe0b5c5cadbb3f7a7718ac34d13e413b8c60f0b9e60c4a"
+    },
+    {
+      "id": "shoe_r",
+      "parentId": "shin_r",
+      "x": 248,
+      "y": 570,
+      "width": 82,
+      "pivot": {
+        "x": 282,
+        "y": 585
+      },
+      "atlasRect": {
+        "x": 517,
+        "y": 817,
+        "width": 208,
+        "height": 144
+      },
+      "externalPngSha256": "7ea7a1c2c63542d8e6ed077747a8810758dab4c60eac94afdecb8c25e0f093dd"
+    },
+    {
+      "id": "pelvis",
+      "parentId": null,
+      "x": 160,
+      "y": 368,
+      "width": 160,
+      "pivot": {
+        "x": 240,
+        "y": 407
+      },
+      "atlasRect": {
+        "x": 524,
+        "y": 56,
+        "width": 204,
+        "height": 169
+      },
+      "externalPngSha256": "9459b69b008c2a990ce0cd18053e1641aed9043fa9ff535a39dece289d81ef5b"
+    },
+    {
+      "id": "hand_l",
+      "parentId": "forearm_l",
+      "x": 104,
+      "y": 389,
+      "width": 63,
+      "pivot": {
+        "x": 148,
+        "y": 404
+      },
+      "atlasRect": {
+        "x": 34,
+        "y": 548,
+        "width": 191,
+        "height": 155
+      },
+      "externalPngSha256": "dcdd0b6d091f969456803a26be4e956d01345af2e1705a0482bc19a6370e3a16"
+    },
+    {
+      "id": "hand_r",
+      "parentId": "forearm_r",
+      "x": 313,
+      "y": 389,
+      "width": 63,
+      "pivot": {
+        "x": 332,
+        "y": 404
+      },
+      "atlasRect": {
+        "x": 283,
+        "y": 548,
+        "width": 189,
+        "height": 152
+      },
+      "externalPngSha256": "b37a1c0f42278f916e367becaef694aebb9c113c91b36f5d9439ebc743383405"
+    },
+    {
+      "id": "forearm_l",
+      "parentId": "upper_arm_l",
+      "x": 99,
+      "y": 348,
+      "width": 69,
+      "pivot": {
+        "x": 117,
+        "y": 368
+      },
+      "atlasRect": {
+        "x": 779,
+        "y": 295,
+        "width": 179,
+        "height": 174
+      },
+      "externalPngSha256": "5abaf08f8d5be630ef9c4fbaf9604347b34a3ad20e60ea20f334217b20a7f2c3"
+    },
+    {
+      "id": "forearm_r",
+      "parentId": "upper_arm_r",
+      "x": 312,
+      "y": 348,
+      "width": 69,
+      "pivot": {
+        "x": 363,
+        "y": 368
+      },
+      "atlasRect": {
+        "x": 1029,
+        "y": 295,
+        "width": 185,
+        "height": 174
+      },
+      "externalPngSha256": "5c2a43ebef9388e5c7e16bb87dde1274da8543fbf52533efea9e65f5ee1273ad"
+    },
+    {
+      "id": "upper_arm_l",
+      "parentId": "torso",
+      "x": 95,
+      "y": 274,
+      "width": 89,
+      "pivot": {
+        "x": 164,
+        "y": 309
+      },
+      "atlasRect": {
+        "x": 285,
+        "y": 281,
+        "width": 175,
+        "height": 197
+      },
+      "externalPngSha256": "6a339a8df97dfb11610099a67ad6664d9afb310becf80fe71333814601cdcc55"
+    },
+    {
+      "id": "upper_arm_r",
+      "parentId": "torso",
+      "x": 296,
+      "y": 274,
+      "width": 89,
+      "pivot": {
+        "x": 316,
+        "y": 309
+      },
+      "atlasRect": {
+        "x": 539,
+        "y": 280,
+        "width": 171,
+        "height": 200
+      },
+      "externalPngSha256": "2f0ac4ca4e01e85d141c22c239d5b240215e39966849ca93996eeb3332a6afcc"
+    },
+    {
+      "id": "torso",
+      "parentId": "pelvis",
+      "x": 144,
+      "y": 236,
+      "width": 192,
+      "pivot": {
+        "x": 240,
+        "y": 388
+      },
+      "atlasRect": {
+        "x": 274,
+        "y": 33,
+        "width": 227,
+        "height": 206
+      },
+      "externalPngSha256": "07c632a57ada4357081efff8d4f1bad5c4599f7f63bc1f5452f6abf5096eff0a"
+    },
+    {
+      "id": "ear_l",
+      "parentId": "head_shell",
+      "x": 120,
+      "y": 52,
+      "width": 105,
+      "pivot": {
+        "x": 184,
+        "y": 138
+      },
+      "atlasRect": {
+        "x": 1037,
+        "y": 37,
+        "width": 188,
+        "height": 201
+      },
+      "externalPngSha256": "b979923c053397b08063f110666c6c8719f34718735439f37299f0363175f1f0"
+    },
+    {
+      "id": "ear_r",
+      "parentId": "head_shell",
+      "x": 255,
+      "y": 52,
+      "width": 105,
+      "pivot": {
+        "x": 296,
+        "y": 138
+      },
+      "atlasRect": {
+        "x": 36,
+        "y": 282,
+        "width": 188,
+        "height": 207
+      },
+      "externalPngSha256": "e3e53728f11573d349008fe05223991379c672fc084c85a927c20741d91464af"
+    },
+    {
+      "id": "head_shell",
+      "parentId": "torso",
+      "x": 137,
+      "y": 86,
+      "width": 206,
+      "pivot": {
+        "x": 240,
+        "y": 251
+      },
+      "atlasRect": {
+        "x": 12,
+        "y": 28,
+        "width": 249,
+        "height": 217
+      },
+      "externalPngSha256": "7ead665e83de491133ddda9fdc00b69cd87986d40befb62de89599f32184411b"
+    },
+    {
+      "id": "eye_l",
+      "parentId": "head_shell",
+      "x": 173,
+      "y": 151,
+      "width": 56,
+      "pivot": {
+        "x": 201,
+        "y": 180
+      },
+      "atlasRect": {
+        "x": 777,
+        "y": 791,
+        "width": 166,
+        "height": 171
+      },
+      "externalPngSha256": "7db00a9f6f44c782465ccc6900d76eee62fd0b29520f14bd8590723961c273e5"
+    },
+    {
+      "id": "eye_r",
+      "parentId": "head_shell",
+      "x": 251,
+      "y": 151,
+      "width": 56,
+      "pivot": {
+        "x": 279,
+        "y": 180
+      },
+      "atlasRect": {
+        "x": 1040,
+        "y": 791,
+        "width": 163,
+        "height": 172
+      },
+      "externalPngSha256": "6ceb36103bb4de32468b5527fbcde351e4248abb626254631c23e1012389795b"
+    },
+    {
+      "id": "brow_l",
+      "parentId": "head_shell",
+      "x": 169,
+      "y": 131,
+      "width": 62,
+      "pivot": {
+        "x": 200,
+        "y": 146
+      },
+      "atlasRect": {
+        "x": 35,
+        "y": 1076,
+        "width": 176,
+        "height": 75
+      },
+      "externalPngSha256": "c8d809786df3af8dfc0694fb7d57d92727d2e34a87c91d304c0e092610135d6f"
+    },
+    {
+      "id": "brow_r",
+      "parentId": "head_shell",
+      "x": 249,
+      "y": 131,
+      "width": 62,
+      "pivot": {
+        "x": 280,
+        "y": 146
+      },
+      "atlasRect": {
+        "x": 297,
+        "y": 1074,
+        "width": 174,
+        "height": 75
+      },
+      "externalPngSha256": "f98eb727d71c26c2eae4daccb5b0bd3b7270b648928e61ff353529706c5d2d96"
+    },
+    {
+      "id": "muzzle",
+      "parentId": "head_shell",
+      "x": 160,
+      "y": 193,
+      "width": 160,
+      "pivot": {
+        "x": 240,
+        "y": 235
+      },
+      "atlasRect": {
+        "x": 755,
+        "y": 110,
+        "width": 243,
+        "height": 110
+      },
+      "externalPngSha256": "668cb07b1a664684d1280f8b42f5490960b7148fb200e2cf153968d6280879d8"
+    },
+    {
+      "id": "nose",
+      "parentId": "muzzle",
+      "x": 218,
+      "y": 209,
+      "width": 44,
+      "pivot": {
+        "x": 240,
+        "y": 225
+      },
+      "atlasRect": {
+        "x": 566,
+        "y": 1078,
+        "width": 121,
+        "height": 88
+      },
+      "externalPngSha256": "a5b61b7337aa4b66a39003b7dcaed071aa7ed298d5216d74941c5bd3436cd337"
+    },
+    {
+      "id": "mouth",
+      "parentId": "muzzle",
+      "x": 216,
+      "y": 234,
+      "width": 48,
+      "pivot": {
+        "x": 240,
+        "y": 248
+      },
+      "atlasRect": {
+        "x": 772,
+        "y": 1080,
+        "width": 199,
+        "height": 104
+      },
+      "externalPngSha256": "c92bdc764b4bbfe5dab7835c3db20cc5113e7b7a57fac294449b80c2f4ebdf22"
+    }
+  ]
+}
