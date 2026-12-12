@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {BEAR_ATLAS_IDS} from '../../scripts/independent-atlas.mjs';
+import {registerAtlasLayers,measureJointSupport} from '../../scripts/independent-atlas-registration.mjs';
+import {compileRig,compileMotion,auditMotionFrames,sampleMotion} from '../../src/animation/rig-motion.ts';
+import {compileMotionLibrary,combineMotions} from '../../src/animation/motion-library.ts';
+import {validatePoseLimits} from '../../scripts/independent-pose-qa.mjs';
+const read=async n=>JSON.parse(await readFile(new URL('../../assets/characters/rabbit/'+n,import.meta.url),'utf8'));
+test('rabbit: independently measured art layout, complete topology and all registered joint points',async()=>{const l=await read('independent-atlas-layout-v1.json');assert.equal(l.characterId,'rabbit');assert.equal(l.approved,false);assert.deepEqual(l.layers.map(p=>p.id).sort(),[...BEAR_ATLAS_IDS].sort());assert.equal(l.layers.filter(x=>x.parentId===null).length,1);const parts=l.layers.map(p=>{const r=p.atlasRect;assert.match(p.externalPngSha256,/^[a-f0-9]{64}$/);return {id:p.id,rect:r,rgba:new Uint8Array(r.width*r.height*4).fill(253)};});const registered=registerAtlasLayers(parts,l.layers,l.canvas);assert.ok(measureJointSupport(registered).every(x=>x.supported));});
+test('rabbit: shared motion engine drives independent ears and hand, exact neutral endpoints and bounded angles',async()=>{const l=await read('independent-atlas-layout-v1.json'),p=await read('pose-profile-v1.json');assert.equal(p.approved,false);assert.equal(p.sourceSha256,l.sourceSha256);const rig=compileRig(l.layers.map(({id,parentId,pivot})=>({id,parentId,pivot,limit:p.limits[id]??[0,0]})));const m=combineMotions(compileMotionLibrary(rig,p.clips),p.parallel.id,p.parallel.clips);const peak=sampleMotion(m,12);assert.equal(peak.ear_l,-4);assert.equal(peak.ear_r,4);assert.equal(peak.upper_arm_l,12);assert.deepEqual(sampleMotion(m,0),sampleMotion(m,24));assert.equal(auditMotionFrames(m,a=>validatePoseLimits(l.layers,p.limits,a).violations.map(v=>v.code)).passed,true);assert.equal(p.rules.length,42);assert.equal(p.actualEvidence.pairChecks,1050);assert.equal(p.actualEvidence.failedFrames,0);assert.equal(p.rejectedStudy.failedFrames,19);});
