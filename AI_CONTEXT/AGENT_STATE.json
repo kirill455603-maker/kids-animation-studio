@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "studioMode": "development",
-  "currentStage": "3.2b",
+  "currentStage": "3.3a",
   "activeTask": null,
-  "lastCompletedTask": "3.2a-rig-keyframe-interpolation-and-frame-qa",
-  "nextTask": "3.2b-rig-passport-reusable-motion-library-combination-qa",
+  "lastCompletedTask": "3.2b-rig-passport-reusable-motion-library-combination-qa",
+  "nextTask": "3.3a-rabbit-independent-art-and-rig-adaptation",
   "status": "idle",
   "priority": "P1",
-  "checkpoint": "generic-rig-ci-green-25-real-frames-975-overlap-checks",
+  "checkpoint": "motion-library-ci-green-31-real-frames-1209-pair-checks",
   "retryCount": 0,
   "blockedTasks": [
     "1.1b-license-eligibility-and-transitive-obligations",
@@ -17,7 +17,7 @@
     "character-canon-visual-acceptance",
     "binary-art-transfer-to-repository"
   ],
-  "lastVerifiedCommit": "dba77acc0dddc720606be3742aceabf3d56b8d42",
+  "lastVerifiedCommit": "f4444c81ef4721b6a620340be16385017408d559",
   "resourceStatus": "public-ci-tested-account-billing-unconfirmed",
   "additionalBudget": 0,
   "updatedAt": "2026-12-12"
