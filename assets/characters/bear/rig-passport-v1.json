@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "characterId": "bear",
+  "species": "bear",
+  "role": "explainer",
+  "revision": "rig-v1-draft",
+  "approved": false,
+  "source": {
+    "layout": "independent-atlas-layout-v2.json",
+    "layoutGitBlob": "99be8d7364cc2620dd40cabb91f16a3e1d7f931c",
+    "poseProfile": "independent-atlas-pose-profile-v2.json",
+    "poseProfileGitBlob": "f3f69f124e3834d320287821f80c45d37c8219a5",
+    "sourceSha256": "c02b2b72727ec527e1798457f8db24bb3ad13bbd8057dcd2c2961d1c326bc986",
+    "assetStorage": "external-chat-bundle"
+  },
+  "canvas": {
+    "width": 480,
+    "height": 640
+  },
+  "viewAngleDeg": 0,
+  "coordinateSystem": "screen x right, y down, positive rotation clockwise; pivots in neutral world coordinates",
+  "rootId": "pelvis",
+  "joints": [
+    {
+      "id": "shin_l",
+      "parentId": "thigh_l",
+      "pivot": {
+        "x": 198,
+        "y": 522
+      },
+      "limit": [
+        -25,
+        25
+      ]
+    },
+    {
+      "id": "shin_r",
+      "parentId": "thigh_r",
+      "pivot": {
+        "x": 282,
+        "y": 522
+      },
+      "limit": [
+        -25,
+        25
+      ]
+    },
+    {
+      "id": "thigh_l",
+      "parentId": "pelvis",
+      "pivot": {
+        "x": 206,
+        "y": 448
+      },
+      "limit": [
+        -12,
+        12
+      ]
+    },
+    {
+      "id": "thigh_r",
+      "parentId": "pelvis",
+      "pivot": {
+        "x": 274,
+        "y": 448
+      },
+      "limit": [
+        -12,
+        12
+      ]
+    },
+    {
+      "id": "shoe_l",
+      "parentId": "shin_l",
+      "pivot": {
+        "x": 198,
+        "y": 580
+      },
+      "limit": [
+        -8,
+        8
+      ]
+    },
+    {
+      "id": "shoe_r",
+      "parentId": "shin_r",
+      "pivot": {
+        "x": 282,
+        "y": 580
+      },
+      "limit": [
+        -8,
+        8
+      ]
+    },
+    {
+      "id": "pelvis",
+      "parentId": null,
+      "pivot": {
+        "x": 240,
+        "y": 385
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "forearm_l",
+      "parentId": "upper_arm_l",
+      "pivot": {
+        "x": 143,
+        "y": 354
+      },
+      "limit": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "forearm_r",
+      "parentId": "upper_arm_r",
+      "pivot": {
+        "x": 337,
+        "y": 354
+      },
+      "limit": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "hand_l",
+      "parentId": "forearm_l",
+      "pivot": {
+        "x": 124,
+        "y": 421
+      },
+      "limit": [
+        -20,
+        20
+      ]
+    },
+    {
+      "id": "hand_r",
+      "parentId": "forearm_r",
+      "pivot": {
+        "x": 356,
+        "y": 421
+      },
+      "limit": [
+        -20,
+        20
+      ]
+    },
+    {
+      "id": "upper_arm_l",
+      "parentId": "torso",
+      "pivot": {
+        "x": 160,
+        "y": 277
+      },
+      "limit": [
+        -10,
+        25
+      ]
+    },
+    {
+      "id": "upper_arm_r",
+      "parentId": "torso",
+      "pivot": {
+        "x": 320,
+        "y": 277
+      },
+      "limit": [
+        -25,
+        10
+      ]
+    },
+    {
+      "id": "torso",
+      "parentId": "pelvis",
+      "pivot": {
+        "x": 240,
+        "y": 376
+      },
+      "limit": [
+        -5,
+        5
+      ]
+    },
+    {
+      "id": "ear_l",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 174,
+        "y": 113
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "ear_r",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 306,
+        "y": 113
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "head_shell",
+      "parentId": "torso",
+      "pivot": {
+        "x": 240,
+        "y": 238
+      },
+      "limit": [
+        -8,
+        8
+      ]
+    },
+    {
+      "id": "eye_l",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 201.5,
+        "y": 156
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "eye_r",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 278.5,
+        "y": 156
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "brow_l",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 200.5,
+        "y": 118
+      },
+      "limit": [
+        -12,
+        12
+      ]
+    },
+    {
+      "id": "brow_r",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 279.5,
+        "y": 118
+      },
+      "limit": [
+        -12,
+        12
+      ]
+    },
+    {
+      "id": "muzzle",
+      "parentId": "head_shell",
+      "pivot": {
+        "x": 240,
+        "y": 215
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "nose",
+      "parentId": "muzzle",
+      "pivot": {
+        "x": 240,
+        "y": 195
+      },
+      "limit": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mouth",
+      "parentId": "muzzle",
+      "pivot": {
+        "x": 240,
+        "y": 223
+      },
+      "limit": [
+        -5,
+        5
+      ]
+    }
+  ],
+  "paintOrder": [
+    "shin_l",
+    "shin_r",
+    "thigh_l",
+    "thigh_r",
+    "shoe_l",
+    "shoe_r",
+    "pelvis",
+    "forearm_l",
+    "forearm_r",
+    "hand_l",
+    "hand_r",
+    "upper_arm_l",
+    "upper_arm_r",
+    "torso",
+    "ear_l",
+    "ear_r",
+    "head_shell",
+    "eye_l",
+    "eye_r",
+    "brow_l",
+    "brow_r",
+    "muzzle",
+    "nose",
+    "mouth"
+  ],
+  "motionLibrary": "motion-library-v1.json",
+  "qa": {
+    "projectedPairs": 39,
+    "alphaThreshold": 128,
+    "verifiedMotionIds": [
+      "greeting-study",
+      "explain-then-attend"
+    ],
+    "visualApproved": false,
+    "rightsVerified": false,
+    "assetsPersisted": false
+  },
+  "openGates": [
+    "visual-canon",
+    "additional-views",
+    "binary-transfer",
+    "articulation-and-walking",
+    "production-render"
+  ]
+}
